@@ -1,43 +1,62 @@
+
 import gzip
-from pathlib import Path
-from shlex import join
 
 
-def read_fastq(file_path):
+def read_fastq(file_path, min_phred=20):
     reads = []
-    full_read = ""
 
     with gzip.open(file_path, "rt") as file:
-        while True:
-            identificator = file.readline()
 
-            if not identificator:
+        while True:
+            identifier = file.readline()
+
+            if not identifier:
                 break
 
-            sequence = file.readline()
-            separator = file.readline()
-            quality = file.readline()
+            sequence = file.readline().strip()
+            separator = file.readline().strip()
+            quality = file.readline().strip()
 
+            # Kontrollimi i formatit FASTQ
             if not separator.startswith("+"):
-                raise ValueError("Invalid Separator")
+                raise ValueError("Invalid FASTQ separator")
 
             if len(sequence) != len(quality):
-                raise ValueError("Sequence and quality lengths do not match")
+                raise ValueError(
+                    "Sequence and quality lengths do not match"
+                )
 
-            reads.append(_quality_validator(sequence, quality))
+            # Kontrollimi i sekuencës
+            if not sequence:
+                raise ValueError("Empty sequence")
+
+            reads.append(
+                _quality_validator(
+                    sequence,
+                    quality,
+                    min_phred
+                )
+            )
 
     return reads
 
 
-def _quality_validator(sequence, quality, min_phred=30):
+def _quality_validator(sequence, quality, min_phred=20):
     filtered = []
+
     for base, char in zip(sequence, quality):
+
         phred = ord(char) - 33
 
-        if phred < min_phred:
+        if phred < 0 or phred > 93:
+            raise ValueError("Invalid Phred quality character")
+
+        if base not in "ATCGN":
+            raise ValueError(f"Invalid nucleotide: {base}")
+
+        if phred < min_phred or base == "N":
             filtered.append("N")
         else:
             filtered.append(base)
 
     return "".join(filtered)
-
