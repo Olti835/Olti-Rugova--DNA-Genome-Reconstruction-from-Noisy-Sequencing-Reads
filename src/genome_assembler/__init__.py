@@ -1,3 +1,5 @@
 from .reads import read_fastq
-from .kmer_index import kmer_generation, build_kmer_data, filter_kmer_frequency, filter_kmer_index, kmer_standard_deviation, build_kmer_index
-from .candidate_generation import candidate_key_generation, candidate_key_filter
+from .kmer_index import build_kmer_index, select_k
+from .candidate_generation import candidate_generation
+from .overlap_detection import approximate_overlap_detection, reverse_complement
+from .overlap_graph import build_overlap_graph
