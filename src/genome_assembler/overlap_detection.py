@@ -1,6 +1,3 @@
-
-# Marrja dhe pergatitja e reads
-
 def get_candidate_reads(pair, reads):
     read1_id, read2_id = pair
 
@@ -27,8 +24,6 @@ def reverse_complement(read):
     return result
 
 
-# Semi-global alignment
-
 def calculate_alignment_score(nucleotide1, nucleotide2):
 
     if nucleotide1 == "-" or nucleotide2 == "-":
@@ -47,11 +42,9 @@ def initialize_alignment_matrix(read1, read2, gap_penalty=2):
 
     matrix = [[0 for j in range(n + 1)] for i in range(m + 1)]
 
-    # Free gaps ne fillim te read1
     for i in range(m + 1):
         matrix[i][0] = 0
 
-    # Penalizimi i prefiksit te read2
     for j in range(1, n + 1):
         matrix[0][j] = -j * gap_penalty
 
@@ -92,13 +85,10 @@ def semi_global_alignment(read1, read2):
     return matrix
 
 
-# Traceback alignment
-
 def traceback_alignment(read1, read2, matrix, gap_penalty=2):
 
     i = len(read1)
 
-    # Endpoint ne rreshtin e fundit
     j = max(
         range(len(read2) + 1),
         key=lambda x: matrix[i][x]
@@ -116,7 +106,6 @@ def traceback_alignment(read1, read2, matrix, gap_penalty=2):
             read2[j - 1]
         )
 
-        # Diagonal: Match ose Mismatch
         if matrix[i][j] == matrix[i - 1][j - 1] + score:
 
             aligned1 = read1[i - 1] + aligned1
@@ -125,7 +114,6 @@ def traceback_alignment(read1, read2, matrix, gap_penalty=2):
             i -= 1
             j -= 1
 
-        # Up: Gap ne read2
         elif matrix[i][j] == matrix[i - 1][j] - gap_penalty:
 
             aligned1 = read1[i - 1] + aligned1
@@ -133,7 +121,6 @@ def traceback_alignment(read1, read2, matrix, gap_penalty=2):
 
             i -= 1
 
-        # Left: Gap ne read1
         elif matrix[i][j] == matrix[i][j - 1] - gap_penalty:
 
             aligned1 = "-" + aligned1
@@ -146,8 +133,6 @@ def traceback_alignment(read1, read2, matrix, gap_penalty=2):
 
     return aligned1, aligned2, alignment_score
 
-
-# Vleresimi i overlap-it
 
 def calculate_overlap_length(aligned1, aligned2):
 
@@ -205,9 +190,6 @@ def calculate_error_rate(aligned1, aligned2):
 
     return (mismatches + gaps) / alignment_len * 100
 
-
-# Pranimi ose refuzimi i overlap-it
-
 def validate_overlap(
     overlap_length,
     sequence_identity,
@@ -229,9 +211,6 @@ def validate_overlap(
         return True
 
     return False
-
-
-# Analizimi i nje drejtimi dhe orientimi
 
 def evaluate_overlap(
     source_id,
@@ -304,7 +283,6 @@ def approximate_overlap_detection(reads, candidate_keys):
             reads
         )
 
-        # Te dy drejtimet dhe te dy orientimet
         orientations = [
             (read1_id, read2_id, read1, read2, "forward"),
             (read1_id, read2_id, read1, reverse_complement(read2), "reverse"),
@@ -331,7 +309,6 @@ def approximate_overlap_detection(reads, candidate_keys):
                 orientation
             )
 
-            # Ruajtja e overlap-it me score me te larte
             if (
                 best_overlap is None
                 or current_overlap["alignment_score"]
@@ -339,7 +316,6 @@ def approximate_overlap_detection(reads, candidate_keys):
             ):
                 best_overlap = current_overlap
 
-            # Perparesi overlap-eve valide
             if current_overlap["valid"]:
 
                 if (
@@ -349,7 +325,6 @@ def approximate_overlap_detection(reads, candidate_keys):
                 ):
                     best_valid_overlap = current_overlap
 
-        # Nese ekziston overlap valid, ruhet ai
         if best_valid_overlap is not None:
 
             valid_overlaps.append(best_valid_overlap)
