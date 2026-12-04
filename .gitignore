@@ -1,7 +1,8 @@
 # Sequencing data and reference genome
 data/raw/
-data/reference/
 data/processed/
+!data/results/
+!data/reference/
 
 # Python
 __pycache__/
