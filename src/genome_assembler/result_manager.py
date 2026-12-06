@@ -36,10 +36,10 @@ def save_test_summary(config, statistics, execution_times,
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
     with open(output_path, "w", encoding="utf-8") as file:
-        json.dump(summary, file, indent=4)
+        json.dump(summary, file, indent=4, default=int)
 
 
-def save_error_details(classified_errors, output_path):
+def save_error_details(classified_errors, output_path, max_examples=10):
 
     output_path = Path(output_path)
     output_path.parent.mkdir(parents=True, exist_ok=True)
@@ -51,28 +51,24 @@ def save_error_details(classified_errors, output_path):
 
         for error_type, errors in classified_errors.items():
 
-            file.write(f"{error_type.upper()}\n")
+            file.write(error_type.upper() + "\n")
             file.write("-" * 60 + "\n")
 
-            file.write(f"Total {error_type}: {len(errors)}\n\n")
+            file.write(f"Total {error_type}: {len(errors)}\n")
+            file.write(f"Showing {min(len(errors), max_examples)} examples:\n\n")
 
-            for index, error in enumerate(errors, start=1):
+            for index, error in enumerate(errors[:max_examples], start=1):
 
                 file.write(f"Error #{index}\n")
-
                 file.write(f"Read ID: {error.get('read_id', 'N/A')}\n")
                 file.write(f"Contig ID: {error.get('contig_id', 'N/A')}\n")
                 file.write(f"Contig position: {error.get('contig_position', 'N/A')}\n")
                 file.write(f"Read position: {error.get('read_position', 'N/A')}\n")
-
                 file.write(f"Contig base: {error.get('contig_base', 'N/A')}\n")
                 file.write(f"Read base: {error.get('read_base', 'N/A')}\n")
-
                 file.write(f"Inserted sequence: {error.get('inserted_sequence', 'N/A')}\n")
                 file.write(f"Deleted sequence: {error.get('deleted_sequence', 'N/A')}\n")
-
                 file.write(f"Length: {error.get('length', 'N/A')}\n")
-
                 file.write("-" * 40 + "\n")
 
             file.write("\n")
