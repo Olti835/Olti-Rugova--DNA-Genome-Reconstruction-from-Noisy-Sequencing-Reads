@@ -1,6 +1,4 @@
-
 import gzip
-
 
 def read_fastq(file_path, min_phred=20):
     reads = []
