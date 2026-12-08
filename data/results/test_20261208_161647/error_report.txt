@@ -1,0 +1,353 @@
+DNA GENOME RECONSTRUCTION - ERROR REPORT
+============================================================
+
+MISMATCHES
+------------------------------------------------------------
+Total mismatches: 9200
+Showing 10 examples:
+
+Error #1
+Read ID: 1
+Contig ID: 43
+Contig position: 3
+Read position: 6
+Contig base: C
+Read base: G
+Inserted sequence: N/A
+Deleted sequence: N/A
+Length: N/A
+----------------------------------------
+Error #2
+Read ID: 1
+Contig ID: 43
+Contig position: 5
+Read position: 8
+Contig base: T
+Read base: A
+Inserted sequence: N/A
+Deleted sequence: N/A
+Length: N/A
+----------------------------------------
+Error #3
+Read ID: 1
+Contig ID: 43
+Contig position: 13
+Read position: 17
+Contig base: T
+Read base: C
+Inserted sequence: N/A
+Deleted sequence: N/A
+Length: N/A
+----------------------------------------
+Error #4
+Read ID: 1
+Contig ID: 43
+Contig position: 14
+Read position: 18
+Contig base: A
+Read base: G
+Inserted sequence: N/A
+Deleted sequence: N/A
+Length: N/A
+----------------------------------------
+Error #5
+Read ID: 1
+Contig ID: 43
+Contig position: 17
+Read position: 21
+Contig base: T
+Read base: A
+Inserted sequence: N/A
+Deleted sequence: N/A
+Length: N/A
+----------------------------------------
+Error #6
+Read ID: 1
+Contig ID: 43
+Contig position: 19
+Read position: 23
+Contig base: T
+Read base: A
+Inserted sequence: N/A
+Deleted sequence: N/A
+Length: N/A
+----------------------------------------
+Error #7
+Read ID: 1
+Contig ID: 43
+Contig position: 24
+Read position: 29
+Contig base: C
+Read base: G
+Inserted sequence: N/A
+Deleted sequence: N/A
+Length: N/A
+----------------------------------------
+Error #8
+Read ID: 1
+Contig ID: 43
+Contig position: 25
+Read position: 30
+Contig base: C
+Read base: T
+Inserted sequence: N/A
+Deleted sequence: N/A
+Length: N/A
+----------------------------------------
+Error #9
+Read ID: 1
+Contig ID: 43
+Contig position: 32
+Read position: 34
+Contig base: C
+Read base: T
+Inserted sequence: N/A
+Deleted sequence: N/A
+Length: N/A
+----------------------------------------
+Error #10
+Read ID: 1
+Contig ID: 43
+Contig position: 48
+Read position: 52
+Contig base: T
+Read base: C
+Inserted sequence: N/A
+Deleted sequence: N/A
+Length: N/A
+----------------------------------------
+
+INSERTIONS
+------------------------------------------------------------
+Total insertions: 3572
+Showing 10 examples:
+
+Error #1
+Read ID: 1
+Contig ID: 43
+Contig position: 7
+Read position: 10
+Contig base: N/A
+Read base: N/A
+Inserted sequence: CC
+Deleted sequence: N/A
+Length: 2
+----------------------------------------
+Error #2
+Read ID: 1
+Contig ID: 43
+Contig position: 21
+Read position: 25
+Contig base: N/A
+Read base: N/A
+Inserted sequence: C
+Deleted sequence: N/A
+Length: 1
+----------------------------------------
+Error #3
+Read ID: 1
+Contig ID: 43
+Contig position: 44
+Read position: 43
+Contig base: N/A
+Read base: N/A
+Inserted sequence: CC
+Deleted sequence: N/A
+Length: 2
+----------------------------------------
+Error #4
+Read ID: 1
+Contig ID: 43
+Contig position: 46
+Read position: 47
+Contig base: N/A
+Read base: N/A
+Inserted sequence: CCC
+Deleted sequence: N/A
+Length: 3
+----------------------------------------
+Error #5
+Read ID: 1
+Contig ID: 43
+Contig position: 60
+Read position: 62
+Contig base: N/A
+Read base: N/A
+Inserted sequence: C
+Deleted sequence: N/A
+Length: 1
+----------------------------------------
+Error #6
+Read ID: 1
+Contig ID: 43
+Contig position: 66
+Read position: 69
+Contig base: N/A
+Read base: N/A
+Inserted sequence: ACG
+Deleted sequence: N/A
+Length: 3
+----------------------------------------
+Error #7
+Read ID: 1
+Contig ID: 43
+Contig position: 78
+Read position: 83
+Contig base: N/A
+Read base: N/A
+Inserted sequence: TCC
+Deleted sequence: N/A
+Length: 3
+----------------------------------------
+Error #8
+Read ID: 6
+Contig ID: 183
+Contig position: 56
+Read position: 45
+Contig base: N/A
+Read base: N/A
+Inserted sequence: GA
+Deleted sequence: N/A
+Length: 2
+----------------------------------------
+Error #9
+Read ID: 6
+Contig ID: 183
+Contig position: 59
+Read position: 50
+Contig base: N/A
+Read base: N/A
+Inserted sequence: GGAT
+Deleted sequence: N/A
+Length: 4
+----------------------------------------
+Error #10
+Read ID: 6
+Contig ID: 183
+Contig position: 60
+Read position: 55
+Contig base: N/A
+Read base: N/A
+Inserted sequence: GGT
+Deleted sequence: N/A
+Length: 3
+----------------------------------------
+
+DELETIONS
+------------------------------------------------------------
+Total deletions: 3867
+Showing 10 examples:
+
+Error #1
+Read ID: 1
+Contig ID: 43
+Contig position: 2
+Read position: 6
+Contig base: N/A
+Read base: N/A
+Inserted sequence: N/A
+Deleted sequence: A
+Length: 1
+----------------------------------------
+Error #2
+Read ID: 1
+Contig ID: 43
+Contig position: 11
+Read position: 16
+Contig base: N/A
+Read base: N/A
+Inserted sequence: N/A
+Deleted sequence: T
+Length: 1
+----------------------------------------
+Error #3
+Read ID: 1
+Contig ID: 43
+Contig position: 27
+Read position: 32
+Contig base: N/A
+Read base: N/A
+Inserted sequence: N/A
+Deleted sequence: GA
+Length: 2
+----------------------------------------
+Error #4
+Read ID: 1
+Contig ID: 43
+Contig position: 31
+Read position: 34
+Contig base: N/A
+Read base: N/A
+Inserted sequence: N/A
+Deleted sequence: G
+Length: 1
+----------------------------------------
+Error #5
+Read ID: 1
+Contig ID: 43
+Contig position: 36
+Read position: 38
+Contig base: N/A
+Read base: N/A
+Inserted sequence: N/A
+Deleted sequence: TGG
+Length: 3
+----------------------------------------
+Error #6
+Read ID: 1
+Contig ID: 43
+Contig position: 52
+Read position: 56
+Contig base: N/A
+Read base: N/A
+Inserted sequence: N/A
+Deleted sequence: C
+Length: 1
+----------------------------------------
+Error #7
+Read ID: 1
+Contig ID: 43
+Contig position: 54
+Read position: 57
+Contig base: N/A
+Read base: N/A
+Inserted sequence: N/A
+Deleted sequence: G
+Length: 1
+----------------------------------------
+Error #8
+Read ID: 1
+Contig ID: 43
+Contig position: 68
+Read position: 74
+Contig base: N/A
+Read base: N/A
+Inserted sequence: N/A
+Deleted sequence: T
+Length: 1
+----------------------------------------
+Error #9
+Read ID: 1
+Contig ID: 43
+Contig position: 83
+Read position: 91
+Contig base: N/A
+Read base: N/A
+Inserted sequence: N/A
+Deleted sequence: GTTT
+Length: 4
+----------------------------------------
+Error #10
+Read ID: 6
+Contig ID: 183
+Contig position: 14
+Read position: 9
+Contig base: N/A
+Read base: N/A
+Inserted sequence: N/A
+Deleted sequence: C
+Length: 1
+----------------------------------------
+
+============================================================
+END OF ERROR REPORT

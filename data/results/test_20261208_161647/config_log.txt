@@ -1,0 +1,66 @@
+=================================================================
+DNA GENOME RECONSTRUCTION - EXECUTION LOG
+=================================================================
+
+TEST CONFIGURATION
+-----------------------------------------------------------------
+DATASET: SRR29154704
+DATA_PATH: data/raw/SRR29154704.fastq.gz
+READS_LIMIT: 5000
+KMER_LENGTH: 12
+KMER_FREQUENCY_THRESHOLD: 0.7
+MIN_KMER_FREQUENCY: 25
+CANDIDATE_MIN_SHARED_KMERS: 7
+CANDIDATE_THRESHOLD: 0.7
+OUTPUT_DIR: C:\Users\Admin\GenomeReconstructionProject_DAA\data\results\test_20261208_161647
+reads_loaded: 2451824
+reads_tested: 5000
+initial_contig_count: 367
+final_contig_count: 350
+initial_reconstructed_bases: 35454
+total_reconstructed_bases: 34344
+contig_merges_performed: 17
+valid_overlaps: 438
+rejected_overlaps: 86
+graph_nodes: 10000
+graph_edges: 438
+Reads loaded: 2451824
+Reads tested: 5000
+
+EXECUTION TIMES
+-----------------------------------------------------------------
+read_loading: 42.1808 seconds
+kmer_indexing: 0.9121 seconds
+candidate_generation: 0.1634 seconds
+overlap_detection: 6.2332 seconds
+graph_construction: 0.0334 seconds
+genome_reconstruction: 0.0047 seconds
+contig_merging: 0.1028 seconds
+error_detection: 0.9480 seconds
+total_execution: 50.5789 seconds
+
+GENOME RECONSTRUCTION
+-----------------------------------------------------------------
+Reconstructed contigs: 350
+Total reconstructed bases: 34344
+
+OVERLAP GRAPH
+-----------------------------------------------------------------
+Graph nodes: 10000
+Graph edges: 438
+Valid overlaps: 438
+Rejected overlaps: 86
+
+ERROR DETECTION
+-----------------------------------------------------------------
+mismatch_count: 9200
+insertion_count: 3572
+deletion_count: 3867
+total_errors: 16639
+total_error_bases: 25289
+total_aligned_bases: 129704
+error_rate: 19.497471165114412
+
+=================================================================
+END OF EXECUTION LOG
+=================================================================

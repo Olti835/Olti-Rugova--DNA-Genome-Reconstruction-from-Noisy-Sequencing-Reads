@@ -2,6 +2,75 @@
 from pathlib import Path
 import json
 
+
+def save_contig_merging_results(
+    initial_contigs,
+    final_contigs,
+    genome,
+    merge_history,
+    output_path,
+):
+    """Save contig-merging statistics, history and final sequences."""
+
+    output_path = Path(output_path)
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+
+    results = {
+        "initial_contig_count": len(initial_contigs),
+
+        "final_contig_count": len(final_contigs),
+
+        "initial_total_bases": sum(
+            len(sequence)
+            for sequence in initial_contigs
+        ),
+
+        "final_total_bases": sum(
+            len(sequence)
+            for sequence in final_contigs
+        ),
+
+        "merges_performed": len(merge_history),
+
+        "genome_reconstructed": genome is not None,
+
+        "genome_length": (
+            len(genome)
+            if genome is not None
+            else 0
+        ),
+
+        "merge_history": merge_history,
+
+        "final_contigs": [
+            {
+                "contig_id": index,
+                "length": len(sequence),
+                "sequence": sequence,
+            }
+            for index, sequence in enumerate(
+                final_contigs,
+                start=1,
+            )
+        ],
+
+        "reconstructed_genome": genome,
+    }
+
+    with open(output_path, "w", encoding="utf-8") as file:
+        json.dump(
+            results,
+            file,
+            indent=4,
+            ensure_ascii=False,
+        )
+
+    print(
+        "Contig merging results saved:",
+        output_path,
+    )
+
+
 def save_contigs_fasta(contigs, output_path):
 
     output_path = Path(output_path)
