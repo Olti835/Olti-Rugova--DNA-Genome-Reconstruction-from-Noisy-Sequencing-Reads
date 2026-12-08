@@ -1,0 +1,1951 @@
+{
+    "initial_contig_count": 367,
+    "final_contig_count": 350,
+    "initial_total_bases": 35454,
+    "final_total_bases": 34344,
+    "merges_performed": 17,
+    "genome_reconstructed": false,
+    "genome_length": 0,
+    "merge_history": [
+        {
+            "source_contig": 1,
+            "target_contig": 2,
+            "source_orientation": "+",
+            "target_orientation": "-",
+            "overlap_length": 52,
+            "sequence_identity": 100.0,
+            "error_rate": 0.0,
+            "seed_support": 38,
+            "round": 1
+        },
+        {
+            "source_contig": 23,
+            "target_contig": 81,
+            "source_orientation": "+",
+            "target_orientation": "-",
+            "overlap_length": 65,
+            "sequence_identity": 100.0,
+            "error_rate": 0.0,
+            "seed_support": 51,
+            "round": 1
+        },
+        {
+            "source_contig": 66,
+            "target_contig": 233,
+            "source_orientation": "+",
+            "target_orientation": "-",
+            "overlap_length": 45,
+            "sequence_identity": 100.0,
+            "error_rate": 0.0,
+            "seed_support": 31,
+            "round": 1
+        },
+        {
+            "source_contig": 93,
+            "target_contig": 94,
+            "source_orientation": "+",
+            "target_orientation": "-",
+            "overlap_length": 55,
+            "sequence_identity": 100.0,
+            "error_rate": 0.0,
+            "seed_support": 41,
+            "round": 1
+        },
+        {
+            "source_contig": 117,
+            "target_contig": 252,
+            "source_orientation": "+",
+            "target_orientation": "-",
+            "overlap_length": 40,
+            "sequence_identity": 100.0,
+            "error_rate": 0.0,
+            "seed_support": 26,
+            "round": 1
+        },
+        {
+            "source_contig": 118,
+            "target_contig": 119,
+            "source_orientation": "+",
+            "target_orientation": "-",
+            "overlap_length": 88,
+            "sequence_identity": 100.0,
+            "error_rate": 0.0,
+            "seed_support": 74,
+            "round": 1
+        },
+        {
+            "source_contig": 203,
+            "target_contig": 217,
+            "source_orientation": "-",
+            "target_orientation": "+",
+            "overlap_length": 71,
+            "sequence_identity": 97.1831,
+            "error_rate": 2.8169,
+            "seed_support": 32,
+            "round": 1
+        },
+        {
+            "source_contig": 218,
+            "target_contig": 219,
+            "source_orientation": "+",
+            "target_orientation": "-",
+            "overlap_length": 81,
+            "sequence_identity": 100.0,
+            "error_rate": 0.0,
+            "seed_support": 67,
+            "round": 1
+        },
+        {
+            "source_contig": 236,
+            "target_contig": 239,
+            "source_orientation": "+",
+            "target_orientation": "-",
+            "overlap_length": 44,
+            "sequence_identity": 100.0,
+            "error_rate": 0.0,
+            "seed_support": 30,
+            "round": 1
+        },
+        {
+            "source_contig": 293,
+            "target_contig": 294,
+            "source_orientation": "+",
+            "target_orientation": "-",
+            "overlap_length": 89,
+            "sequence_identity": 100.0,
+            "error_rate": 0.0,
+            "seed_support": 75,
+            "round": 1
+        },
+        {
+            "source_contig": 305,
+            "target_contig": 306,
+            "source_orientation": "+",
+            "target_orientation": "-",
+            "overlap_length": 97,
+            "sequence_identity": 100.0,
+            "error_rate": 0.0,
+            "seed_support": 83,
+            "round": 1
+        },
+        {
+            "source_contig": 312,
+            "target_contig": 313,
+            "source_orientation": "+",
+            "target_orientation": "-",
+            "overlap_length": 49,
+            "sequence_identity": 100.0,
+            "error_rate": 0.0,
+            "seed_support": 35,
+            "round": 1
+        },
+        {
+            "source_contig": 318,
+            "target_contig": 319,
+            "source_orientation": "+",
+            "target_orientation": "-",
+            "overlap_length": 87,
+            "sequence_identity": 100.0,
+            "error_rate": 0.0,
+            "seed_support": 73,
+            "round": 1
+        },
+        {
+            "source_contig": 325,
+            "target_contig": 326,
+            "source_orientation": "+",
+            "target_orientation": "-",
+            "overlap_length": 67,
+            "sequence_identity": 100.0,
+            "error_rate": 0.0,
+            "seed_support": 53,
+            "round": 1
+        },
+        {
+            "source_contig": 331,
+            "target_contig": 332,
+            "source_orientation": "+",
+            "target_orientation": "-",
+            "overlap_length": 47,
+            "sequence_identity": 100.0,
+            "error_rate": 0.0,
+            "seed_support": 33,
+            "round": 1
+        },
+        {
+            "source_contig": 358,
+            "target_contig": 359,
+            "source_orientation": "+",
+            "target_orientation": "-",
+            "overlap_length": 54,
+            "sequence_identity": 100.0,
+            "error_rate": 0.0,
+            "seed_support": 40,
+            "round": 1
+        },
+        {
+            "source_contig": 363,
+            "target_contig": 364,
+            "source_orientation": "+",
+            "target_orientation": "-",
+            "overlap_length": 79,
+            "sequence_identity": 100.0,
+            "error_rate": 0.0,
+            "seed_support": 65,
+            "round": 1
+        }
+    ],
+    "final_contigs": [
+        {
+            "contig_id": 1,
+            "length": 99,
+            "sequence": "GGAAAGTGGTGACCTTTCGCCAGCATTTGCGTGCCGATCAAGATCCTCGCGCCGCCGCGATGCACTTCCGCCAGTTGTTGTTCCAGCGCTCCTTTGGGG"
+        },
+        {
+            "contig_id": 2,
+            "length": 145,
+            "sequence": "GGTACGTCGTTACTCCACTGCCCTGGGCGCAACGTTGCTTTACCGGTCAGTTGAGGCCACGGTTTGGTGTCACTGAGTAAGGCCAGTAACGATTCATGCATCGCCGCATATTGCGGATGCTGCGGCGCCAGTCCTGCAACAAAAG"
+        },
+        {
+            "contig_id": 3,
+            "length": 99,
+            "sequence": "CGGAAACGGTGGGCCGTCTGGCGAAAGTAAAAAATATTATCGGAATCAAAGAGGCAACAGGGAACTTAACGCGTGTAAACCAGATCAAAGAGCTGGTTT"
+        },
+        {
+            "contig_id": 4,
+            "length": 98,
+            "sequence": "GAACACCTGGCTAATATCGACGCCACGGAAGAAGGTACGGACATAATCATTCGCCGGATTATTAAGAATTTCATCCGGTGTACCAACCTGCACCACTT"
+        },
+        {
+            "contig_id": 5,
+            "length": 99,
+            "sequence": "GCATCATAATTATCATATTTTGGATATGAACTTTCATTCCCAAAATATTTTCTTGTAAGAGGCAAGTCTTTATGCCTAATAAAGACATCTAGGTTAGTT"
+        },
+        {
+            "contig_id": 6,
+            "length": 99,
+            "sequence": "GTCACAATCGACGTTGGCCCCTAAATCGAGGACCACCGTTTTGCCCTTTTGCTGATGCGGTAATACCGTCACCAGCGCCGGACGCTCACTCCCCTCCAG"
+        },
+        {
+            "contig_id": 7,
+            "length": 98,
+            "sequence": "GTGTTAGTGCCGGTAATACCGGGGCGCTGATGGGGCTGGCAAAATTATTACTCAAGCCCCTGGAGGGGATTGAGCGTCCGGCGCTGGTGACGGTATTA"
+        },
+        {
+            "contig_id": 8,
+            "length": 99,
+            "sequence": "ATCCTGGTGACGATATCTGAATTGTTATACATGTGTATATATGTAGTAATGACAAAAATAGGACAAGTTAAAACTTTACTGGAGATACAATGATTCAGA"
+        },
+        {
+            "contig_id": 9,
+            "length": 97,
+            "sequence": "ATGCTGGGGTGTCGACGCCCGGACCGGTTGCGGCAACCTCAAATGTGCGGATGTTGATCCCCGCGCTCATCAACCGCAGCTGCTCCAGTGATTCCGC"
+        },
+        {
+            "contig_id": 10,
+            "length": 99,
+            "sequence": "TACTGGCACCATCTGCACATCCAGATTTGGGTTGCTACGGTGCAAATCGAGATAGTCGTGGAACAGCTTAATAGACTCTTCTTTCGGCGTGTAATAGGT"
+        },
+        {
+            "contig_id": 11,
+            "length": 98,
+            "sequence": "CTGGCACATGACCTGCCTGACCCGTTAGAGCCGCTGGAAATCGACGGCACGCTACTGCCGCGCTATGTGTTCATTCACGGCGGGCCGCGTGTATTCAC"
+        },
+        {
+            "contig_id": 12,
+            "length": 74,
+            "sequence": "ACCTATGTTCATCATGTTTACAACCTCTATTTTTTCATTGTCACTGAGGTTGTTTTTTTTGCGCGAAATTAAAA"
+        },
+        {
+            "contig_id": 13,
+            "length": 99,
+            "sequence": "CCGGTGAACTCATCGAACGCCGCGATCTCCGTCGTACATGCTCCCGAAAGTTGTTCGCGTATACTATTTACAACCTCCTCAGGGAGAAGTCCTTTGATA"
+        },
+        {
+            "contig_id": 14,
+            "length": 97,
+            "sequence": "TTACAATCTCGCGCAGCAACCGATGAGTTTCGTGCAAAACGAAAAAGCGAAAGCGTTTCTTGAGGCTTCCGGGGCGGAAGGATTGCCCTTGATCTTA"
+        },
+        {
+            "contig_id": 15,
+            "length": 98,
+            "sequence": "CATTAAGCACCTGCGCCACCTCCTGCGCAGCCTTTCTGACGCTGTAACCGGTTACGAGCTTAACCAGATCCAGACCGTCACCATTGCCACACTGGCTG"
+        },
+        {
+            "contig_id": 16,
+            "length": 99,
+            "sequence": "TCTCTATATATATTAAGGCCGACGCCGAACATAATTCACTACGCATATATGGAATGTCACTTTTTTTAATTTCGCGCAAAAAAAACAACCTCAGTGACA"
+        },
+        {
+            "contig_id": 17,
+            "length": 99,
+            "sequence": "GTCAGAAGGGTTAACACATGTGAACTGTTGATAAACACCGTTATCGGCAACAGGCCAAAGATGCTGACAGGCCTGAACCAAAAGGTACGGGGTCCGGTT"
+        },
+        {
+            "contig_id": 18,
+            "length": 97,
+            "sequence": "AGAGTAGCTTGCGCCAATGGGTAAGGTGGGCTTGCATTTGCTTAATAGAAAGGCGTTAATAGGCAAAACGAAATGAAACGAAAGTTTTACGAAAGGA"
+        },
+        {
+            "contig_id": 19,
+            "length": 98,
+            "sequence": "CTTTTATCTTCCACTGATGGCTCGACTGACGGCGTGGTGCTATCGCAGATCAACGCGCCGCCATAGGCACGCACAGCGATCCCCTGCTTTTCCAGAAA"
+        },
+        {
+            "contig_id": 20,
+            "length": 99,
+            "sequence": "CGTTCACCTGGTGTACGGTCACGGCGGCGATCTGCTTAAACAGGCGCTGAAAGATGACAACCTGAACTGGGTGCTTCAGGCAGAACAGCTGGGTACAGG"
+        },
+        {
+            "contig_id": 21,
+            "length": 98,
+            "sequence": "TTTCATATCTGCGCCGTTGGCAATCAGAATGCCGGTGTTGATCTCCTGAATCTGACGCTGCTCGTCGGTGGCGTCTTTGTGCTCAACAATGCCGGTAA"
+        },
+        {
+            "contig_id": 22,
+            "length": 98,
+            "sequence": "CATAGATACTGCCGCACCAAATAAAAAGTTGCGGTCAATACCGTAAGCGATATTTAACACACGATCGGTGTTAGTAATTTTCCCAGAGACAGTGTCTT"
+        },
+        {
+            "contig_id": 23,
+            "length": 132,
+            "sequence": "GCCAGACGGCGGGAGTCAGTGCAGTCACTGCAACCATCAACAGCAGTACTCAGAGTCAGAACGTGACATTTATCGCCGATGTCAGGACGGCGAAGATCGCGGATCTGGTGGTCATTAAGGATGGTTCAGAGG"
+        },
+        {
+            "contig_id": 24,
+            "length": 99,
+            "sequence": "GTGCTGGCATCGGCGATAAATGTCACATCCCGGCTCTGACTGCTGCTGTTGATGCTGGCAGTGACTGTACTGACTCCCGCCGTCTGACTGGTGACAGAG"
+        },
+        {
+            "contig_id": 25,
+            "length": 99,
+            "sequence": "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGTGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG"
+        },
+        {
+            "contig_id": 26,
+            "length": 99,
+            "sequence": "ACATATGAGAACGTTATGAATCTTGCCCTAAGAAAGATTATATATGATCCAATTAGTTATATTCATCCTCAACGAGTAAGTTTGAATAATGCACGTATT"
+        },
+        {
+            "contig_id": 27,
+            "length": 99,
+            "sequence": "ATGCGATAGTTGAACAGCGTCGTCAGGAGGGGGCAAGAGATAAAGATATAAGTGTTTCGGGAACAGCTTCAATGCTTCTTGAACTGGGGCTTCGTGTAT"
+        },
+        {
+            "contig_id": 28,
+            "length": 99,
+            "sequence": "GTGCGTAAGCGCCCGGGTATGTATATCGGCGACACGGATGACGGCACCGGTCTGCACCACATGGTATTCGAGGTGGTAGATAACGCTATCGACGAAGCG"
+        },
+        {
+            "contig_id": 29,
+            "length": 98,
+            "sequence": "GGCTTTGCTTCTGAGGACTGCTCCAGTTTTTTGGCCTTCTCATTGGCCTGCTCCATCGTCATACAGGTATCGGATGTGGTGGCGTTACACTCAAATTC"
+        },
+        {
+            "contig_id": 30,
+            "length": 99,
+            "sequence": "ATTTTATGCATGCTGTTCTCAGTAACTGCACCACAAAAATAGTTCTTCCTGCTCCGAAGGTGTTCAGTTCTGAATCATTGCCGCACAATTTTAATATGG"
+        },
+        {
+            "contig_id": 31,
+            "length": 99,
+            "sequence": "ATTCTAACTTGATCGATAGGAATTAAAATCCCCAAAAGACTAAAAAAGCACCACGAAAAGGATGTTTCTTCAACACCCCTTGTGCACCATATGAGCGGA"
+        },
+        {
+            "contig_id": 32,
+            "length": 99,
+            "sequence": "GAACAGGAGAGCGCACGAGGGAGCTTCCAGGGGGAAACGCCTGGTATCTTTATAGTCCTGTCGGGTTTCGCCACCTCTGACTTGAGCGTCGGTTTTTGT"
+        },
+        {
+            "contig_id": 33,
+            "length": 99,
+            "sequence": "AGCTAATTCTGATATTAGCGATCCCATGTATTATTGGCTTTATGCCAGCTCCGGCAGGATTAAGCGAACTGGCGTGGGTGCTTTTTGGTATTTACCTGG"
+        },
+        {
+            "contig_id": 34,
+            "length": 98,
+            "sequence": "ACCCCGTATAATGTGAGGCTTTTAACAGGGAGAGGTCCGCGTGCAATCACTTACTACGGCGCTGGAAAATCTACTGCGCCATTTGTCGCAAGAGATTC"
+        },
+        {
+            "contig_id": 35,
+            "length": 99,
+            "sequence": "CGTTTGCTGACTGGCCAGCCAGCTCAAGGCATCAAAAGCGTCTTTGAGAGGGAAAGGAATATCGATAACCCGAATGCCGGGTGTCGCCGGAATCTCTTG"
+        },
+        {
+            "contig_id": 36,
+            "length": 99,
+            "sequence": "CTTTGTCGTTGACCGTGGCGCTGACGGTGTAATTGCTTGCACTTAGCACGCCCAGGGCTGAAGTGGGAACGCTGACGCTCCAGCTACCGTCCGCCTGCA"
+        },
+        {
+            "contig_id": 37,
+            "length": 98,
+            "sequence": "GGATCATGGTGCCCATACCGCCGTCCAGCACCAGAATACGTTCATTTAACTGCGCACGCAGTTGTTCCACTTTGCTGCTCACACTTGCTCCCGACACG"
+        },
+        {
+            "contig_id": 38,
+            "length": 99,
+            "sequence": "GAAGCACCGTTGCCCCTTCCCGGTTACGCTCCCTTCCCAGCAGGTAATCAACCGGACCACTGCCACCGCCTTTTCCCCTGGCATGAAACTTAACTACCA"
+        },
+        {
+            "contig_id": 39,
+            "length": 84,
+            "sequence": "TCGCTAAGCTGCTGAACGATACCGATATGGCAATCATCGACAAACGTCGTCCGCGTGCGAACGTTTCCCAGGTGATGCATATCA"
+        },
+        {
+            "contig_id": 40,
+            "length": 99,
+            "sequence": "GCTGAAGCACCGTTAAGGCATCATAAATCGACTGGTTAACCGGCATAACACCGGCGATACCGACAATACCGCACATACGTCTTTTTCCTCGTTAAGCCA"
+        },
+        {
+            "contig_id": 41,
+            "length": 99,
+            "sequence": "GGTCTGGATTGATTACGCCATAATCGCGGTGATTGCTTTTTCCTCTCTGGTTAGCCTGATCCGCGGCTTTGTTCGTGAAGCGTTATCGCTGGTGACATG"
+        },
+        {
+            "contig_id": 42,
+            "length": 99,
+            "sequence": "ATTTTGGGGCTGACGGCACCCAGCGATAATTTTATACGCCGCTCGTTATACCATCTGATGTAAGTATCCACATGCTGCATGAACTTTTCTGACGTGATG"
+        },
+        {
+            "contig_id": 43,
+            "length": 99,
+            "sequence": "GCAAAAAAGCGCGTGGAATAAACATAGCACTGAAAAACTGGGGAAAAACCGAATTTACGAGAACGTGCTCGCTAAACCGAATTCGTTCGGGAAAATATA"
+        },
+        {
+            "contig_id": 44,
+            "length": 99,
+            "sequence": "CCACATGCGTGTGTAACTGTGGGTCCTGATCGCGACTGGTGTCATGGTTAAACAGTGCCATCACCAGATTACCGGTCAGCACCGTTTCTGACTGTCCGT"
+        },
+        {
+            "contig_id": 45,
+            "length": 99,
+            "sequence": "CTTATAGACGAACACCGCTGCAATAATGATCCACGCGATGGGCCACAAACCGTAGAAGAAGCCATAAATCACCGAGGCCAGCGCGTTAGCGACCGGCAT"
+        },
+        {
+            "contig_id": 46,
+            "length": 99,
+            "sequence": "CATTACACGATGTGCGTGGACTCCAGGAGACCTGCAATGAATCTCTGGCAACAAAACTACGATCCCGCCGGGAATATCTGGCTTTCCAGTCTGATAGCA"
+        },
+        {
+            "contig_id": 47,
+            "length": 98,
+            "sequence": "CGTTAAGGTTGATGGCAATCTCAACAGCTTTGAATTAACCGGACAGGCTGGTGCGGATAATCATTTCAATAGCCGCTGGTTGCTCGGTCAAAAGCTCA"
+        },
+        {
+            "contig_id": 48,
+            "length": 99,
+            "sequence": "AGACAATAAAGATGCCACTGTTTATCAGTCAGGTCTTTATAACGTCATTGTTTATCACCACACGGGAAAAGTCGCCTTAATGAAGGAAGGTCAGTTTGT"
+        },
+        {
+            "contig_id": 49,
+            "length": 99,
+            "sequence": "GTTGGAGGGCCATTCCGGCAGTACGCTCAGAATATGGCGCAGATACGCTTCCGGATCGATACCGTTCAGACGGCAGGTGCCGATCAGCCCGTACAGCAG"
+        },
+        {
+            "contig_id": 50,
+            "length": 99,
+            "sequence": "GACACAGTCTGTCTCGGAAAGAAAAATTACGTGTTCTTCGGTAGCGATCACGGTGGCGAGCGTGGAGCACTGCTGTACGGGCTGATCGGCACCTGCCGT"
+        },
+        {
+            "contig_id": 51,
+            "length": 99,
+            "sequence": "TATCATAAGAAAAAAAATGGTAAAACTGAAAGTATAAAGCATGAGGAAGTCAGGGTATTTTCAGGGCCTCACGCACAAGAGTTTTTGCAGCTCTTATCA"
+        },
+        {
+            "contig_id": 52,
+            "length": 99,
+            "sequence": "TCTGCAAGGAGTGAGCTAAATTCTTCCTCACGAAGCTTAAGGTTTTTTATAGATGATTGATGTAAATACTTTTCTGGAATTAAATCTTTTTGTTCCCTT"
+        },
+        {
+            "contig_id": 53,
+            "length": 99,
+            "sequence": "TCATTATCATGAAAGCCGCAACGAAGGGCATCGCGATATCTGCCTGATCCCGGCTTCTGCGCACGGAACTAACCCCGCTTCTGCACATATGGCAGGAAT"
+        },
+        {
+            "contig_id": 54,
+            "length": 99,
+            "sequence": "TCCTTAACTACATCATTATTGCCGTTGGTGCGATGACGGTGTTCGGATCGCTGGGCGTCTCGTGGGATAAACTCCAGTGGCTGGCCGCAGCATTATCCG"
+        },
+        {
+            "contig_id": 55,
+            "length": 99,
+            "sequence": "ACATTGCATGTATGAAGTGTGTTTGTTTTTCCTATTTGTTTATGAGTAACGGAGTCTGGTTATGAAAATCTTTATTGATGATGGTTCTACCAACATTAA"
+        },
+        {
+            "contig_id": 56,
+            "length": 99,
+            "sequence": "GCATCATCCAGTAAACTAAAAGACCATTCCGGTTTAAAGCTGTTAGGGCTGATTAACGTTTTCACGTCACCATCCTCCAACCAGGCAAGTTTAATGTTG"
+        },
+        {
+            "contig_id": 57,
+            "length": 99,
+            "sequence": "GTGCTGGGCAGCATGGGAGAACGCTGGGCCGGCCAGGGGGCTGAACAGCTGGGACTGCAGGGCAGTGTCGATAAGGATATCTTTACCCGTCTTCTGGAG"
+        },
+        {
+            "contig_id": 58,
+            "length": 99,
+            "sequence": "GCATTTTGCTGATGCAGCGATGAGAGATCGACCGGATTCGTCTGGTTGAGCAGTAGCGTCGCCAGCAATTTTTTCTGTGCGGGGGTAAAACCGGGAAGA"
+        },
+        {
+            "contig_id": 59,
+            "length": 99,
+            "sequence": "ACCCTGGCGGGCGGTGCGCTGCGTGAAGGCCTGGTCTACGGTATGTTGCATCTTACCGTCGAGCAGGATATTCGCAGCCGTACGCTGCGTAATATTCAG"
+        },
+        {
+            "contig_id": 60,
+            "length": 76,
+            "sequence": "ATCCCAAAATCAAACGGCAAAACGCGACCGCTGGGCATACCCACAATGAGGGACCGGGCCATGCAGGCACTGTGGC"
+        },
+        {
+            "contig_id": 61,
+            "length": 99,
+            "sequence": "AATAAAAACATTCCCCCGCAACTGACAGACAAAGATTTATTCGGTAATGAAACCACTCTGGCTGTATCCGAGGAGGATATTCAGGCTGCGCTTGAAGGA"
+        },
+        {
+            "contig_id": 62,
+            "length": 99,
+            "sequence": "ACATCCACCAGCGTGAATCGCACCAGATAGCGCAGTGAGATTGTGTTAGTCAGTTTTTCATTTTTATAATCGGACGATACTGTTGATTTCAGTGCAGAG"
+        },
+        {
+            "contig_id": 63,
+            "length": 99,
+            "sequence": "GTCGGCAGCTTCCCGGAACGGGCAACCGGCTCACCCAGACAGACCCGCCGCATCCATACCGCCAGCTGTTTACCCTCACAGCGTTCCAGTAACCGTGCA"
+        },
+        {
+            "contig_id": 64,
+            "length": 99,
+            "sequence": "TCACTGTACCGTACGCACCACGCAGTTGCGGGATAGCACGCAGAACAGCCTCACGCAGAGTACCGCCTTGTTTCAGCTCCCAGTTCACCAAATGTGCAA"
+        },
+        {
+            "contig_id": 65,
+            "length": 98,
+            "sequence": "ATGTAGCAGAAATCCTTCTTGAAGGTTTACGTCGTCTGGAATACCGCGGATATGACTCTGCCGGTCTGGCCGTTGTTGATGCAGAAGGTCATATGACC"
+        },
+        {
+            "contig_id": 66,
+            "length": 152,
+            "sequence": "GCTGGAAGAGGAGCTTGATGACACGGATGACGCTGCCGGTCAGGACACATCTGTCAGCCCGGAAAATGCGCTGACCGGACATGAAAATGAGGTGGTATCAGCGCAGCCGGATACCGTGATTGATACGGCTGCTCTGGTCACGGTCGTGGCAC"
+        },
+        {
+            "contig_id": 67,
+            "length": 99,
+            "sequence": "GGAAGAAATCAGCTCCGTTAAACACATTCCGGAATTTGTTCGTCGTGCGAAAGACAAAAATGACTCTTTCCGCCTGATGGGCTTCGGGCACCGCGTGTA"
+        },
+        {
+            "contig_id": 68,
+            "length": 99,
+            "sequence": "CTTCATACCGTCACTGTGCATTTCGCTCCAGTGGGCGATCCAGCCAACGGTACGTGCCATAGCGAAGATCACGGTGAACATAGAAGACGGAATACCCAT"
+        },
+        {
+            "contig_id": 69,
+            "length": 99,
+            "sequence": "GTATGCGCTTACATAAATCGTTGCTGCTAAGCAGGTTTGGAATATTTAGTATCTTCCCGATGATACTGGTTGTTCTGTACGGCATTTCAATCTATTTAA"
+        },
+        {
+            "contig_id": 70,
+            "length": 98,
+            "sequence": "CAGCTACGATGATACCATGCGCTGAATGCCCCTATGGAACAAACTATTCCAACCCAAATTAATGGGAAAATAGATAAAATTATACCCAGAGGTTCATT"
+        },
+        {
+            "contig_id": 71,
+            "length": 99,
+            "sequence": "GTTCATCCGCACGTCTCACAAGCCCCATATAACCATCCTTATCAATAAGATATAAGTGCGCATGAGCAAACTCATGCCCCAAACCTAATGCAGGTGATT"
+        },
+        {
+            "contig_id": 72,
+            "length": 97,
+            "sequence": "CGGCATTATGAACTGGCTGGAAGTTTAAGCTCTGTCCCAGCGCCGCCTCCTCAGAAAAGAGTCGGCGCTGAAATTCTCCTTTCGTTCTGGAAAGCGC"
+        },
+        {
+            "contig_id": 73,
+            "length": 98,
+            "sequence": "GTGTTGAATAATGGAATCAGCTATACGCCGGGCATCTGCCGGTAACAATCCAGATGTGCGTATTACATTGGTTTTCTTCAGATTATGCGAGGCGCTTT"
+        },
+        {
+            "contig_id": 74,
+            "length": 96,
+            "sequence": "CCGCAATAGCGGGCAATGCACGAGCGGAAGAGAGTACACCGTCCAGCTGGCGGCCACCGTGGTTAGAAACCACAATCCCATCAGCACCAAAACGTA"
+        },
+        {
+            "contig_id": 75,
+            "length": 99,
+            "sequence": "CTTCGATCCGTCCATCTCATGGAAAGACCTTGAGTGGATCCGCGATTTCTGGGATGGCCCGATGGTGATCAAAGGGATCCTCGATCCGGAAGATGCGCG"
+        },
+        {
+            "contig_id": 76,
+            "length": 99,
+            "sequence": "CTATAAGACCTATAAAAGGATCGCTGTCTGGATAAAACAGCGGTGCAAATACCAGTCCTGCTGCCGTGCCAAAAATAAAAAAGTCATACCATTCCATTA"
+        },
+        {
+            "contig_id": 77,
+            "length": 99,
+            "sequence": "TATTTAACATGCGCTTCACCAGCTCCTCTGTAGGCCTGCAGGCCGTTTCCCACGCCACGATTTCCCCGTTAAACAAATCAAGTATCGGGGAAAGGTACA"
+        },
+        {
+            "contig_id": 78,
+            "length": 99,
+            "sequence": "GTGTGAAACAGTAAGTTCACACTCTGCGTTAATTCATTTACACGTGAGCAACGGGTTTCGGCGTATGACCGGCGTTGCGAAGCAGCATCAGCAAATAGT"
+        },
+        {
+            "contig_id": 79,
+            "length": 99,
+            "sequence": "GAGCAGGCGAAGTCCTGGTATAACCAGATGATGGATTCCGCAGAAAAGGGCAAAGCGTTCGAGCAGGCGATTATGCCCGCGCAGATGCTCTCGCAAGTG"
+        },
+        {
+            "contig_id": 80,
+            "length": 99,
+            "sequence": "GCACCAGGTCATCACCAGCGCCGGGATCACCGTGTAGGTGTATTTCACCGCGGTGACCGGGATCAGGGCAAATTCGACATGTTCACCCTGGGCCGCTTT"
+        },
+        {
+            "contig_id": 81,
+            "length": 99,
+            "sequence": "GAAGACGTCAACACTCACTGCCCCTGTCGTGTGTCATCACTGTGAGGAAGCCCCTTGCCTGCAGGTCTGCCCGGTCAATGCCATCTCCCAGAGGGATGA"
+        },
+        {
+            "contig_id": 82,
+            "length": 99,
+            "sequence": "TCTCTGTAGTATTGCAGTTCGTTCTCAATTTCACAATACTGAGTGTAAAATTCGTCGCTTTTCGATTTTTTAGGTTTGTGCAGTAACTTGTTTGTTGCA"
+        },
+        {
+            "contig_id": 83,
+            "length": 98,
+            "sequence": "AATTAGTGCTCTGCTCTGTAATTTAAAGGATCTTCTTGTGATCCTGTAGCTATAGTCGTAATCTTTTGTCCTGAAAACAAAAAAACCGCCTGGGGAGG"
+        },
+        {
+            "contig_id": 84,
+            "length": 99,
+            "sequence": "TCACCGGCCCGGCGAAAGTGTACGAAAGCCAGGATGACGCGGTAGAAGCGATTCTCGGCGGCAAAGTTATCGCTGGCGATGTGGTGGTGATCCGGTACG"
+        },
+        {
+            "contig_id": 85,
+            "length": 99,
+            "sequence": "GAATACGACGTTTCTCACCGTATTGAGCAATCAGCTCGCCATCGGCGCTGTAAATCTGCATCGGAATTTGCAGGCGAACATCTTTTAATGTCGCCACAT"
+        },
+        {
+            "contig_id": 86,
+            "length": 98,
+            "sequence": "GGCGCAACTGGCCTGCGATGCCCTGCAGATGGCGCTGTGGCGGCGTAAGAGGCCCCGGAACGTTATCGTTCACACGGACCGTGGAGGCCAGTACTGTT"
+        },
+        {
+            "contig_id": 87,
+            "length": 99,
+            "sequence": "TCTTTAAATATCTTATTGATCCGCAGATGCTCGGTGTGTCCAGCAGCGTGGTTTACCAGCTGACGGACTATATCGGCTACGACATCATGCTCCAGTACA"
+        },
+        {
+            "contig_id": 88,
+            "length": 99,
+            "sequence": "CTGTTAATAGTGCCAATGTACCCGAAAATGAATTGACATATCAGTTTCAGCGTTGGGGACAGAATCATACAGTTCGGATTCTGGAAAGTAGTGAAGGGA"
+        },
+        {
+            "contig_id": 89,
+            "length": 99,
+            "sequence": "ATTAACCTTTCCGTTTCTGGCATTAAAGCCATCCCAGCGAGCTCGGCAGAAATTAATGGAAATAACTCTCGAAGTAACACCCATCCAGACCAGCTGCCG"
+        },
+        {
+            "contig_id": 90,
+            "length": 99,
+            "sequence": "GACCAGATGCGTGCGCCCTCCACGCCCCTGGCGGCCTTCAAAGTTACGGTTGCTGGTGGAGGCACAACGCTCACCCGGATTCAGGCGATCGTTGTTCAT"
+        },
+        {
+            "contig_id": 91,
+            "length": 98,
+            "sequence": "ATTGTAGTCAGTACCACCAATAGTGTAGGTTGGCCCGGTTAATACACCCGCATCACTGATATCAGCACCACCGCCAAGGTATGACGTAAATGAATCAG"
+        },
+        {
+            "contig_id": 92,
+            "length": 143,
+            "sequence": "TCGCGTAAGTTTGCTGCCCGGGCAGAATGGCAACCGATCATCTTAAGCGTGGCATTGCCGCCTGGCCTTGTGCGATTTGAAACATCTTCGGAAGACGCGAGCCAGTGATTTCACTGGCTTTGTTGCATTTTGCATAACAAATG"
+        },
+        {
+            "contig_id": 93,
+            "length": 98,
+            "sequence": "TCTTATATATATCCGGTAACTGCGCAGCCTCCTGCCAGACCATTTTTCGCGGGCACAATATTTACAGACTACCGAAAAGCCAGTTGATGAAATTGAGG"
+        },
+        {
+            "contig_id": 94,
+            "length": 98,
+            "sequence": "GGCGCAGCGTGCGGAAGAGGCCCGCACCTCTTCGCTATCTTCTTCTGACCGTTCCCGCCCTCTCTCAGCCTCAGCGTTCCCCGACACACTGCCCGGTA"
+        },
+        {
+            "contig_id": 95,
+            "length": 99,
+            "sequence": "GTGTAATATTAGGTCATTGATCATATTGTGATGGGCACTTAACTCAATCAGAGATTCTTGCCGGGAGAGATCCAGCGATGCTAGCTTGTTATAATCAAG"
+        },
+        {
+            "contig_id": 96,
+            "length": 99,
+            "sequence": "TTTGGTGCACTGACAGGGCGTGTGGTTGGCGGTGTTCTGGGGGGAATGATTGCCTCCGCTGTATCAGGAAAAATTGCCGGAGCGCTGGTTGAAGAAGAT"
+        },
+        {
+            "contig_id": 97,
+            "length": 98,
+            "sequence": "GTACGCTGACCATTCTTTGCGGTACGGGTCATGTGGTTTACACCATTCTGCCGATCATCTACGACGTTGCTATTAAGAACAATATCCGTCCGGAACGT"
+        },
+        {
+            "contig_id": 98,
+            "length": 99,
+            "sequence": "GGATGGACGCAGGTCCGAATCAGCACCAAGAAGGGCGACTACAGCGATTGCCCCGAGGAAGATCCACATTGCCAGCCAGTTGCTTTTCGGCAGTTTTTT"
+        },
+        {
+            "contig_id": 99,
+            "length": 98,
+            "sequence": "GAACAAAATCCGCAGGTGGGACAAGTGATGCCAGGCGTGCAGGGCGCTGATGCGCCAGTCGTGGCGCAGAACGGTCCTTCGCGTGATGTGAAGCTGAC"
+        },
+        {
+            "contig_id": 100,
+            "length": 87,
+            "sequence": "GGTAGTAATTCTCTTTACACTCCTTACCATTGGCGGCTTTCAGGCAGGGGCCGTAGGCGAGGATCCGCAGCGTCGCATTTCCTGTAT"
+        },
+        {
+            "contig_id": 101,
+            "length": 87,
+            "sequence": "ATACAGGAAATGCGACGCTGCGGATCCTCGCCTACGGCCCCTGCCTGAAAGCCGCCAATGGTAAGGAGTGTAAAGAGAATTACTACC"
+        },
+        {
+            "contig_id": 102,
+            "length": 98,
+            "sequence": "GATATACCCGAAAGCGCGCAGCTTCTGACAGACTGATGCCAGTGCAACAGCCACCTCTTTGGTGTCCAGTCCCGGCACACCGAGAAAGCGCGGTTTAA"
+        },
+        {
+            "contig_id": 103,
+            "length": 98,
+            "sequence": "TTACCAATAACATCGGCACCACCGACGAAAACGGTCAGTACACCGGACTGAAAGCCCTGCTGGCGGCGGAGTCGGTAACCGGAGTTAAACCGCGCATT"
+        },
+        {
+            "contig_id": 104,
+            "length": 98,
+            "sequence": "CAGCTTAACCGCGCGCATCTTCGCCATCTTCTGGCTGACGCTGGCGCTGGTGTTGATGTTGGTTTTGATGTTACCCAAGCTCGATTCACGCCAGATGA"
+        },
+        {
+            "contig_id": 105,
+            "length": 73,
+            "sequence": "CTTCCGGATCTTTTCCCAGACGACCGACAAGAATGACCTTGTTAATGCCACGAACTGCCATGATGTGTCTCCT"
+        },
+        {
+            "contig_id": 106,
+            "length": 99,
+            "sequence": "GTACAACTGACGGAGTGACACAGAGTGACGGAGCTGGAAAGACATTTGCTGAACGCCTTAGAGCAACTGCAACAGGACTATATGCAGCGGCTGAGCGAA"
+        },
+        {
+            "contig_id": 107,
+            "length": 99,
+            "sequence": "GCTTCAAGTATTTTTTTCATAGCTATTCCTTGAGGCTATGTTTGTCATAATTCAAGTTACATGTGCAGCAACCTAAATTATTAATATAGTTAGAGCAAT"
+        },
+        {
+            "contig_id": 108,
+            "length": 99,
+            "sequence": "CTATTAGATCAGCGCGATATTATTTTTTATCACGATAGTGAACATGAATCATTTATAGAAATGATACCGGGCAGCTACGCTATTTTCTTCCCGCAGGAT"
+        },
+        {
+            "contig_id": 109,
+            "length": 99,
+            "sequence": "ATTATTGACCGTCGGCGTTAACCATGCCGGACGCACCGCTTCGATGGGATCGATAGATTCACGCCAGTCTGGTACGTGCTGGTTAAGGTAGGTCATCAA"
+        },
+        {
+            "contig_id": 110,
+            "length": 99,
+            "sequence": "CTATATCGGTTATGAGCACGTCATGGAAGTGGGTACTTACGCCAAAGAACTGCGCGGTGCGACGAAAGAGAAAGAGAGCCTGCCGCAGATGCTGCGCGG"
+        },
+        {
+            "contig_id": 111,
+            "length": 98,
+            "sequence": "GGGATACCGCGCCGGAGGCCATGTGTGATGCGGTGGAGATTAACAGCGGGCTGGTCCGGTATCTGCGGGAAAATTTTAACGGTGTCAGGGTACAGTGT"
+        },
+        {
+            "contig_id": 112,
+            "length": 98,
+            "sequence": "ACACTGTACCCTGACACCGTTAAAATTTTCCCGCAGATACCGGACCAGCCCGCTGTTAATCTCCACCGCATCACACATGGCCTCCGGCGCGGTATCCC"
+        },
+        {
+            "contig_id": 113,
+            "length": 99,
+            "sequence": "GTTCCGGTAACTTTCAACTTGAGTCCAACCCGGAAAAGCACGACAAAACGCCACTGGCAGCAGCCAACGGTAACTGAACATGGTGGATTTAGATATTGA"
+        },
+        {
+            "contig_id": 114,
+            "length": 99,
+            "sequence": "GGGTGGGTGAGAAAGGATTTAAATAATGCGTCATGCGGCGTACTGGTCGTGAAGTTTGTCATGGCGATCCGTCACCTGTTGATAAGATGGCCCGACTTT"
+        },
+        {
+            "contig_id": 115,
+            "length": 157,
+            "sequence": "GGATAGATGTGCACAACACAACATATAACTACAAGCGATTGATGAGGTAAGGTATGAGCTTTTTTCACGCCAGCCAGCGGGATGCCCTGAATCAGAGTCTGGCAGAAGTCCAGGGGCAGATTAACGTTTCGTTCGAGTTTTTCCCGCCGCGTACCAG"
+        },
+        {
+            "contig_id": 116,
+            "length": 109,
+            "sequence": "GCGCATACCCTTAAACAGTTCGAGTCCGGACTACATGGCGTCATCAAACTGATTTTTCAGCCTGCAGAGGAAGGTACGCGTGGCGCGCGGGCGATGGTCGATGCAGGTG"
+        },
+        {
+            "contig_id": 117,
+            "length": 98,
+            "sequence": "ACGTTGGACTTCGCCTCTATGTTTATCGTGATGATGAGTTTTCAAAGGCGAAGTGTAGCCTGTTTCCTTATCTAATCCCAGCCGGTCGATCACCCTCG"
+        },
+        {
+            "contig_id": 118,
+            "length": 99,
+            "sequence": "GTCGTGAAGCGATTCACAGATGTCTGCCTGTTCATCCGCGTCCAGTTCGTTGAGCTTTTCCAGCAGCGTTAATGTCTGGCTTCTGATAAAGCGGGCCAT"
+        },
+        {
+            "contig_id": 119,
+            "length": 99,
+            "sequence": "GTGCTTTACCGCTGTTTTTATCTTCTTCTTCCAGGGCGTTGATCTCTTCAATGCTCATAAAGGTGAAGAACTTCAGGAAGCGGTAAACGTCGGCATCCG"
+        },
+        {
+            "contig_id": 120,
+            "length": 99,
+            "sequence": "CTATTTCTCCTCACTGGATAACATGGTTGCCCAGGGCAATGTTCTGCCCGTTCTGTACGGTGAAATGCGCGTGGGGTCGCGGGTGGTCTCTCAGGAGAT"
+        },
+        {
+            "contig_id": 121,
+            "length": 97,
+            "sequence": "GTCCGGGTGATCGGCGTGTCATATTTCACTTCCGTACCCAGCACCGTCTCGGAGCCGGAGGATTCAAATCCCTCCGGCGGAGTCTGCTCCTGCTCAC"
+        },
+        {
+            "contig_id": 122,
+            "length": 98,
+            "sequence": "TATTACGGTCAAAGGTACCCAGGATGCCCGTGAACTGGGCAACGCTTTTAGTGCTGATATCCCTGATTTCGATCTTTATTCCAGTAATACCGTCCGGA"
+        },
+        {
+            "contig_id": 123,
+            "length": 98,
+            "sequence": "GCCCTACGCTCATCGCCCTGCGTCAGCAACCAAAAATCCTGCGCCAGATTGAGCGTCTTCCCTGGCTGCGTTTCGAACTGGTGGAACACATCCGTCTG"
+        },
+        {
+            "contig_id": 124,
+            "length": 99,
+            "sequence": "AGATTGGGCAATAGAATCATGCAGTTCGCGCGCAATGGTGGCACGCTCTTCCATCACGATCAACTGTTGCTGACGTTCCTGATGGCGATCCAACGCCAG"
+        },
+        {
+            "contig_id": 125,
+            "length": 99,
+            "sequence": "ACGTGATATTGAACTGCGGGTGTATGACACTGATGATGAAGAGAATCATCAGGAGTTTACCTGCCAGCCAGATATGACTTGTGATGATAAAGGCTGCCA"
+        },
+        {
+            "contig_id": 126,
+            "length": 98,
+            "sequence": "TTCCAGCACAAAGCGATGATGCTGTAGCTGTTCTGGGGTTACAGCAATTTTGTCATTACTTACACATCCCGCCATCTGCAGGCTTAGCGCAACAAACG"
+        },
+        {
+            "contig_id": 127,
+            "length": 99,
+            "sequence": "GGCGATCTGAAATCACTCGGCAGTGCATGGGAAGGGTTGCGCATCCGCATTGCAGATCTGATTGACGGTCCGCTGCGTTCTGTCACGCAGTGGCTCACG"
+        },
+        {
+            "contig_id": 128,
+            "length": 99,
+            "sequence": "ATTCTTCTCCCCTCATAGGTGACGAATAGCATTTTGTGTTGAGGATCACAAAACGAATAATTGCTGGTCGCCGCGATAAGGTCTGCCAAAGACAACAAG"
+        },
+        {
+            "contig_id": 129,
+            "length": 99,
+            "sequence": "ACCTGACGCAGGGTATAGATAACTTCCACCAGATCGCTTTGTGCCGCCATCACCGCATCAATATCTTTATACGCCATCGGGATTTCGTCGATCACTTCG"
+        },
+        {
+            "contig_id": 130,
+            "length": 99,
+            "sequence": "GATCCAATGATTTACTTTTTTCATTTCGCTGTTTCCTCACTCACAATTCGGTTCACCAGGCGGCCCACGCCTTCTACTTCCACTACTACTTCATCGCCA"
+        },
+        {
+            "contig_id": 131,
+            "length": 99,
+            "sequence": "GTTAAGGAGGCTGAGGCCTGGAAAATCCAGATTCGTGGTGGAGCGGCGACAGAATCAGACTGGGTACGTGCTGGTGGTCGTAATCCGGATGATGTCAAA"
+        },
+        {
+            "contig_id": 132,
+            "length": 98,
+            "sequence": "GCCTGCATCCTGAACCAGGAATTATTCTTCGGACTGGTCGTCGGTGTGCTGCGGCTCCTGTCGTTTCGTTGCGGCACTACTGCCTCCTTTATCACTGG"
+        },
+        {
+            "contig_id": 133,
+            "length": 98,
+            "sequence": "GACTAACGGTGCGTGCGGCATTATTCCGGCAGTGCTGGCTTATTACGATAAGTTCCGTCGTCCGGTAAACGAGCGGTCAATTGCCCGCTATTTTCTGG"
+        },
+        {
+            "contig_id": 134,
+            "length": 99,
+            "sequence": "CGCCAATCTCCCCCTGACAGCCGACTTCCGCGCCAGAGATGGAGGCGTTCATTTTATACAGCGCGCCAATAGCCCCCGCGGCCAGAAAATAGCGGGCAA"
+        },
+        {
+            "contig_id": 135,
+            "length": 99,
+            "sequence": "CATCAGAACCGTCATCCCCAGCAGCAGGAACTTACGATTCATCTTTCCAGCTAGCGTTGAAAGCGTCAGGCTGGTCAGAACCGCCAGCGCGCCGGAGAT"
+        },
+        {
+            "contig_id": 136,
+            "length": 99,
+            "sequence": "TTTTTGCCATGACCCTGTGCGTGTTTGTGCTGATTGCTTCTGAATTTATGCCCGTCAGCCTGCTCACGCCGATTACCCGCGATTTAGGCGTGACGGAGG"
+        },
+        {
+            "contig_id": 137,
+            "length": 99,
+            "sequence": "CTGCAGGCTGGTATCAGGTTCCTGTGACAAAGGAAACCCTGCAGGCCCCGGCGGGGCTGTCTTCAGTGGCAGATTCCGTATGGACGGGGAATCACCTGA"
+        },
+        {
+            "contig_id": 138,
+            "length": 98,
+            "sequence": "TTTCTAAACTGTGCGAACGTGCTTTCGCTACCGGCCTGCCGGTATTTATGGTGAACACCAACACCTGGCAGACTTCTCTGAGCCTGCAGAGCTTCAAC"
+        },
+        {
+            "contig_id": 139,
+            "length": 98,
+            "sequence": "CACTGGCGCAGCCTGTTGACGTGTATTGGTCTGGTAATTGCCACCAACGTGACTTACTACATGTTGCTGACCTATATGCCGAGTTATTTGTCGCATAA"
+        },
+        {
+            "contig_id": 140,
+            "length": 98,
+            "sequence": "TCGATTTTCTGCTCGATATTTTCGTAATGCTCGACGAGAATTTCCTTCGCTTCCTGTATATCTGACGCCGCCGGTGTCCCACCTTTCAACGGACGATT"
+        },
+        {
+            "contig_id": 141,
+            "length": 99,
+            "sequence": "ATGATATGCAGGAACTGCGGGCCTTTCAGGTCGCGCATGTTCTTCAGCGTGGTGATAAGCCCCAGCACATCGTGACCGTCCACCGGGCCGATGTAGTTA"
+        },
+        {
+            "contig_id": 142,
+            "length": 99,
+            "sequence": "CCATTAAAGAGCTGCTCAAACGTACCGAAGAACATATTAAAGGCATGGTGGTGCCTGGCACATTGTTTGAAGAGCTGGGCTTTAACTACATCGGCCCGG"
+        },
+        {
+            "contig_id": 143,
+            "length": 99,
+            "sequence": "GGCTTATCGTTCGATGAATGCCTGCTATTGCTGCTGGTATGCTCGATGATTGGCTGGGTGGCAGCGTGGCTTGCCACGGTACAACATTTACGCCACTTT"
+        },
+        {
+            "contig_id": 144,
+            "length": 99,
+            "sequence": "GGGTATGGACGTGTATGAGAACGAACGCGATCTATTCTTTGAAGATAAATCCAACGACGTGATCCAGGATGACGTATTCCGTCGCCTGTCAGCCTGCCA"
+        },
+        {
+            "contig_id": 145,
+            "length": 98,
+            "sequence": "GTTCCGCACCGGTTCGGGGCTGTTTTCCAGCTCCTCTTCCGGCAACAGCGCCACGCCACACCCGAGCGCCACCATCGATAGGATTGCTTCATGTCCGC"
+        },
+        {
+            "contig_id": 146,
+            "length": 99,
+            "sequence": "GTGTAATCACATTAGGTATCAACGGCTATATGAATTGCGTTGGCCTATATTAGCATGGAATGCGAAGCGCCTTTATATTACTGAAAGCCACACTGGCGA"
+        },
+        {
+            "contig_id": 147,
+            "length": 98,
+            "sequence": "TAAAAACCATGCCAGCTCTTGCCAGAATGAGCGCGTCCCTGAAAAAAACAGCCGGATAATAAGCAATGAAAAGGGTGGCGCCACCATTGCGCCAAACT"
+        },
+        {
+            "contig_id": 148,
+            "length": 99,
+            "sequence": "CTTTGCGACCTTCGGCGATGGCGGTAACGACCAGATCGGAACCACGGACGATATCGCCGCCAGCAAAGATTTTCGGGTTACTGGTCTGGAAGGCGTTGT"
+        },
+        {
+            "contig_id": 149,
+            "length": 99,
+            "sequence": "CTGGATGACGATTTTATCCCCTCCTGCCAGAATATTCAGGTCAGTAAGAAACTGCGTGTTTATCTCAAAGAGGTACAGGGGGCCATTGGCGGACGGGCA"
+        },
+        {
+            "contig_id": 150,
+            "length": 99,
+            "sequence": "GGCCAGCACAAAGGTGGCAGATTGCAGCAGTTCTGTGTCATGGATATCGGCCTGCCAGATACCGTCACGCAGATGCAGCGGCAGATTAACGGCTCTTGG"
+        },
+        {
+            "contig_id": 151,
+            "length": 98,
+            "sequence": "GACAACGGCGTAACGACTGCCCCGACGGTGATCACCGAGCAGGACGGCACGGTGGAGATCAGTGTCACCAGCCAGACGGCGGGCACCAGTGCCGTCAC"
+        },
+        {
+            "contig_id": 152,
+            "length": 99,
+            "sequence": "GTGTGGCGTCTTCGCCAATGGATATGCGTGAAATGCTGAACAAAAAAGCGGAAGAGAAAGGCGCAACGGCCTACCAGATTACTGAAGCTCGTAGTGGTG"
+        },
+        {
+            "contig_id": 153,
+            "length": 99,
+            "sequence": "GTTTATGGTATCATGATGATGTGGTCGTGACAATCTTAAGAACATTTAGGTTATTTTATGTATATTGAACAGCATTCTCGCTATCAAAATAAAGCTAAT"
+        },
+        {
+            "contig_id": 154,
+            "length": 99,
+            "sequence": "AACTCACGCACATTATTATTATTTATTATCCAACCAGTCTTATTATGCAAAATTAACTCACTCGGGCCAGTCTCACAATCAAAAGCTAATACAGGTATA"
+        },
+        {
+            "contig_id": 155,
+            "length": 99,
+            "sequence": "CATATTGCCAAAATCATGATATTAGCAATATAGAATTTATTTCCGTCACAGATAATATACAGGATTATTATAGTGAAGCCTCATTATATTTGATGACAT"
+        },
+        {
+            "contig_id": 156,
+            "length": 99,
+            "sequence": "GTCCACTACGGCTATGACGATAAAGGCCGTCTGACCAGTGAGCGCCAGACGGTGAAGAACCCGGAGACGGGGGAACTGCTGTGGCAGCATGAGACGAAA"
+        },
+        {
+            "contig_id": 157,
+            "length": 98,
+            "sequence": "CGCCAGCAGGGAAGCACACTGACACTTGCAGGCAACGGTGAAGAACGCTGGAAATTAACCCGCCCGCTTAGCCAGCATGCGGCATTGATTGAGGCCGC"
+        },
+        {
+            "contig_id": 158,
+            "length": 99,
+            "sequence": "CTGTATGTTCTTCTCTACTTTACCCCGATCGATGCATAACGCGGCAACTTTGTAGTACCAGCGTGATGACGTTCGCGTTTGCTGTGCGTGTAATGTAGT"
+        },
+        {
+            "contig_id": 159,
+            "length": 99,
+            "sequence": "AACAAACGCATAGCCAATCAGCGCGAAGGTAATGGTGGTGTCTTTAAAGGTCAGTGCCGGACCCCAGTACGGATCGTGAGCAATCACGCCACCGAAGTA"
+        },
+        {
+            "contig_id": 160,
+            "length": 99,
+            "sequence": "GTTTATGGGTATCTACATGCGCTTTATCCGTCCGGGGCGTGTGGGTGAAGTCTCTGTCATTGGTATCGTGCTGCTGGTTGCCTCTATCTACTTCGGTGG"
+        },
+        {
+            "contig_id": 161,
+            "length": 99,
+            "sequence": "CGCATGGACGCAATCTGGCCGCCCTGGGTCATATCCTTTGCGTTAAAACTCATGATGAAACTCCGGGAAAATCTGGAACAGGGCAGAAAAGGATGATGT"
+        },
+        {
+            "contig_id": 162,
+            "length": 99,
+            "sequence": "CAGTTCTGGATCACCGTGAACGGGTACGCCTTTTTATTCAGATCCAGTTTCCGCATGGGAGTGACTGGTCTGAAGTATTGCGCCTGACTGACATTGTTA"
+        },
+        {
+            "contig_id": 163,
+            "length": 99,
+            "sequence": "ATACGGTTGATCAAACCTTCGGCATCTACCAGACGAAAGAGACGCGGCTTATCGTTACCTGGCTGTGGACGTGGCGTGACGGTACCGATCTCGATCGAT"
+        },
+        {
+            "contig_id": 164,
+            "length": 99,
+            "sequence": "GACGATAAATGATTACGGCGGGTTGAGTGCAAAGAAGGAGCAAAATCTGCTCTGAAACAGGCTCGGAAAACGTTTGCGCTTTTTTTGCCACAGGTCAAT"
+        },
+        {
+            "contig_id": 165,
+            "length": 44,
+            "sequence": "GTGCGCCACCATCCGGCCCCGGTATTTATCATCGTAAGTAAAGT"
+        },
+        {
+            "contig_id": 166,
+            "length": 99,
+            "sequence": "TGCTAAATCCTATAAATATAGCAATTTTATCTATTTCTTTTTTTGTTATTTTTTTTATTAACTTTGAGTCATTAAAAAAGGCTTTAGGATTTTTTAACA"
+        },
+        {
+            "contig_id": 167,
+            "length": 97,
+            "sequence": "GTTGGAATTCCGTATGAAATTGTTTCGAGAAGAGAAGGGGATATTGCTGAAAGTTGGTCATCACCCGAAAAAGCAAATAAGTATCTCAATTGGAGTG"
+        },
+        {
+            "contig_id": 168,
+            "length": 99,
+            "sequence": "ACCCTGAACAGCAGCACCGATTGCTACAGCTTCGTCCGGGTTAACGTCTTTACGCGGCTCTTTACCAAAGAACTCAGCAACTTTCTTCTGAACCATTGG"
+        },
+        {
+            "contig_id": 169,
+            "length": 99,
+            "sequence": "GTCTTCCGCTCAGCAGACCGACGTTAACCTGCCGTACATCACTGCAGACGCGACCGGTCCGAAACACATGAACATCAAAGTGACTCGTGCGAAACTGGA"
+        },
+        {
+            "contig_id": 170,
+            "length": 99,
+            "sequence": "AGCGTGGAGCGTCAGCTTAGCCCGATAACCCTGCTTAACTATCAACGTCAGCTTGAGGCGATCATCAATTTTGCCAGCGAAAACGGCCTGCGAAGCTGG"
+        },
+        {
+            "contig_id": 171,
+            "length": 98,
+            "sequence": "GCCCGATCGCGCACGGCGAGGGGATCGTTGATATCAATATCCAGCAGCCGATTCATATCATCGACGTCGATGTTTTTCGGCAGATGACGCGGCGCTTT"
+        },
+        {
+            "contig_id": 172,
+            "length": 99,
+            "sequence": "AAAAAGTACCGACCAGAGCCTGGTCCTGTGCGACACCGTGCGTTATCTGCCGGAGTCCTTTGAGATCCCCTGGAATCCGAACACCCGTACCGAGGTGAG"
+        },
+        {
+            "contig_id": 173,
+            "length": 98,
+            "sequence": "GTTATCAGGACCTGAGCGGCGTCGGCGTCGTACACCGCAGGAAAAAATTGCCATTATTCAGCAGACTTTGGAGCCCGGTATGACCGTGTCTCATGTCG"
+        },
+        {
+            "contig_id": 174,
+            "length": 99,
+            "sequence": "GGCTTCAGATTCATTATCCTGTACGCGTGGAGCACTGTTGCGTGGCGGAGTAATCATGTTTCGAATGGATTCCGGCATCTTTTTAAATTCCTCTGTACG"
+        },
+        {
+            "contig_id": 175,
+            "length": 99,
+            "sequence": "ATAAGGTTGAGGCGGTTCTGTTACCCGCTTATGCACAGAAAACCGGGAAAACCACCGATGAAATTGCTGCCATGCTGGCGGATGAGACCTGGATGTCCG"
+        },
+        {
+            "contig_id": 176,
+            "length": 98,
+            "sequence": "CACTATGATCCGCTGGCCAACCGTGTCCAGTGCTCCATCACCACGTTGGCCATTGAGTGCGGGCTGGCGACAGAGTCCGGTGCCGGAAAACTCTCCAT"
+        },
+        {
+            "contig_id": 177,
+            "length": 99,
+            "sequence": "GGCATTAAACGCCGCATGCAGACCTATACGAATTTGCAGATAAGTGCGCAGAGCCGTGACTTCCTGCTGACGTGGGATCCGCATTACTTTACTCAACAT"
+        },
+        {
+            "contig_id": 178,
+            "length": 98,
+            "sequence": "CCTTGATCTGCCGATGGAATTCGAAAGTATCGGTAAAGCGGGAAGCCGTCTGGGTACGGCGCTGGCGATGGCGGTTGACCATGAGATCAACATGGTGT"
+        },
+        {
+            "contig_id": 179,
+            "length": 98,
+            "sequence": "ATATTTGATGGCGCTCTGTAACGGCTCCACTGCACCAGGTGCGTGGGCACAGAAAGTTTTACCCGGGCCTAAGAATCGACACAGTTGCTCAAGTGTTT"
+        },
+        {
+            "contig_id": 180,
+            "length": 99,
+            "sequence": "TGATTAATCACAGCGTTTCATCTGGCCTCAAAACCTGGATAGATCAGGTCTGTCAGGCTGGTTTAACGTTTCGTTTTACTTCCGCTGGTGCCGTTGGGT"
+        },
+        {
+            "contig_id": 181,
+            "length": 99,
+            "sequence": "CCATTAATTTCAGCGTGGCTTGCAGATAACTTTCCTGATGATCCAGCGCCAGATGTGCTTCATCGCAATAGATACCGCCGCGCGTCGAGACAATAAACG"
+        },
+        {
+            "contig_id": 182,
+            "length": 98,
+            "sequence": "GTTGAAGTCGGTAATAAACAGTGGGTTAATGGGCATTTGTGCCAGCGTTTTTTTACCCAACTGTTCTTTGGTCACTGGCAGCACGCCCATCAGTTCAT"
+        },
+        {
+            "contig_id": 183,
+            "length": 99,
+            "sequence": "TTATGAAGGTGAAGCGGCTTGTGCTCTGGAGGCGCTCGCAGCCTCATGTGACGGAGTGACGCATCCGGTGACGATGCCGCTGGTGGACAATCAACTGGA"
+        },
+        {
+            "contig_id": 184,
+            "length": 98,
+            "sequence": "TAGTTACGCCACATCCACCACTATGCAGTATGCAGGATGCGCGCCGCAGCAATAACCCCCTGCCCCAGAGACAAGCCGCCATCACCCGCCGGTAAACT"
+        },
+        {
+            "contig_id": 185,
+            "length": 60,
+            "sequence": "GCGTATCGCTGGTATAAAGCGTTTCTGGATTAAACTGCGGCGCATTATTCAGCTCTTCGT"
+        },
+        {
+            "contig_id": 186,
+            "length": 60,
+            "sequence": "ACGAAGAGCTGAATAATGCGCCGCAGTTTAATCCAGAAACGCTTTATACCAGCGATACGC"
+        },
+        {
+            "contig_id": 187,
+            "length": 99,
+            "sequence": "AAATACGGCATCAGTTACCGTGAGCTGCAGGAGATGCTGGCTGAACGCGGAGTGAATGTCGATCACTCCACGATTTACCGCTGGGTTCAGCGTTATGCG"
+        },
+        {
+            "contig_id": 188,
+            "length": 98,
+            "sequence": "ATCATGGGTCGTTACCGGCGACGGAACGTGTTCTGGAGTTGTTTGTCCAAAGCGGTGCCCAGTGGCTGGTGATCCTTGGCGACGTGTTGAATCACGGC"
+        },
+        {
+            "contig_id": 189,
+            "length": 99,
+            "sequence": "ACGCTAATTCAGCGTTACAAACGTTTTTTAGCCGATGTGATCACACCCGATGGTCGCGAATTAACGCTACACTGCCCGAATACGGGTGCGATGACCGGT"
+        },
+        {
+            "contig_id": 190,
+            "length": 99,
+            "sequence": "CTGCCGGATTCATTACTTGCCCCTGCTCACCAGGCCAACGTAACAATGCTTCAGCTCCGATACATTTTTCTGTTTTGATATCGATTATTGGCTGGTAAT"
+        },
+        {
+            "contig_id": 191,
+            "length": 99,
+            "sequence": "GTATTGTGATATTGAGAACGAACTGCAATACTACAGAGAGCACTTCTCTGATAAGGTTGTTTATTGCAATTGTGATGATCCTAGAGTAAGCAATTTCTT"
+        },
+        {
+            "contig_id": 192,
+            "length": 99,
+            "sequence": "CTTCTCCGGATGCAGCCTACTACTGGATTCAGGCGAATGTGCTGAAGGCCGATAAGATGGATCTGCGGGAGTCTCAGGGATGGCTGAACCGTGGTTATG"
+        },
+        {
+            "contig_id": 193,
+            "length": 98,
+            "sequence": "AGTGACATCCGGTTTGTGGTTTTTCACCTTTTCGCAAAAGCGCACCACGCTCTTAAGATTTAGCCAGTAGCTGTGCAGCACATGAAAATGCAGGACCA"
+        },
+        {
+            "contig_id": 194,
+            "length": 97,
+            "sequence": "GGCGAATATTGCCCTGTTTCGTCTGTTTAATCGCGATCTGTTCGGCAATTTCAATGAGTTATATCGCACCATTACTCGCACACCGGGTCCGGTGGTC"
+        },
+        {
+            "contig_id": 195,
+            "length": 99,
+            "sequence": "GATCGATTCTGACTATCAGGGCCAGTTGATGATTTCCGTGTGGAACCGTGGTCAGGACAGCTTCACCATTCAACCTGGCGAACGCATCGCCCAGATGAT"
+        },
+        {
+            "contig_id": 196,
+            "length": 97,
+            "sequence": "GGATATCGGTCATTAAGGCATAAGCGCGTTTCTGCGCTTCTGCCACGGTATGACCCAGCGCGGTGACGCACAGTACGCGCCCGCCGCTGGTCACTAC"
+        },
+        {
+            "contig_id": 197,
+            "length": 99,
+            "sequence": "GGTATTTGTTGCATTTATTGCAGTTGTTCGCCTGGCGCAGAAATATAAGCCGGAATATGTCTTTATTCGTAATAAGCCGCTGGCAATGACCGTCGGAAT"
+        },
+        {
+            "contig_id": 198,
+            "length": 99,
+            "sequence": "GTATATGTCCTGCGGCTTGCGCGCATTTCTCGATTATGTAAAAACGGGTCAGATCTGCCAGAGTCAGCGTCACCGACCACAATAATTATTTGCTATTCG"
+        },
+        {
+            "contig_id": 199,
+            "length": 57,
+            "sequence": "CCTACAAAAGGCTCAACCAGACATTCGCCCTTGGGCAAATGCCGTTTAATATCATCA"
+        },
+        {
+            "contig_id": 200,
+            "length": 125,
+            "sequence": "TGAGAAGCAGGTGAACGGGGCGTTCTATCACGTTCACTGGTACAAATACCCGCTGACGTACTGGCTGAACATCATCACATCGCTGGGCTGTCTGGAAGGTGGTGACCTGGATATCGCTTATCTTT"
+        },
+        {
+            "contig_id": 201,
+            "length": 99,
+            "sequence": "TGTCCCTGCGGCATCTGCGGATTCTGCCTGTGAGGGGCGTTTTGTAAACCCGATCACGGATATCTGCTGGAGCTGTATTTTCCCGCTCTCGCTGGGCAG"
+        },
+        {
+            "contig_id": 202,
+            "length": 99,
+            "sequence": "GCATATGACACCCCCTTTGTCTGGTTGATATTTCGATAATACCAGAAATATCTTGATCTGAATTTCATTTCGATTATTCTGGAAATATAGATTTATTCA"
+        },
+        {
+            "contig_id": 203,
+            "length": 97,
+            "sequence": "GTAACATTGGGATTGTCGAGCAACTACAGAACGGGGTAACGGCTCCCAACAGAGCAGCCAGGAGATAGCCTCTCCCTTTTCTGGCCCCCATCATTTG"
+        },
+        {
+            "contig_id": 204,
+            "length": 99,
+            "sequence": "CTGTATGAACATACCGATAATCTGTGTCTGACTAATGTGCTGTATCGCTCGCCGGATCGATTTCAGTTTCTCGCCGGGCTGAATCAGTTGCTGCCACAA"
+        },
+        {
+            "contig_id": 205,
+            "length": 96,
+            "sequence": "CAGTAATTGCATAAACAAGATCTCGCGACTGGCGGTCGAGGGTAAATCATTTTCCCCTTCCTGCTGTTCCTTCTGTGCAACCAGCTGTCGCACCTG"
+        },
+        {
+            "contig_id": 206,
+            "length": 99,
+            "sequence": "TGCCTGACTTTGACGTTGACTTCTGTATGGAGAAACGCGATCAGGTTATCGAACACGTGGCGGACATGTACGGTCGTGATGCGGTATCGCAGATCATCA"
+        },
+        {
+            "contig_id": 207,
+            "length": 99,
+            "sequence": "TTCTTTAATATTATGGGAAAAGGTGATGCATTTTGCAGAGGAAGAGTATTCCCCGGTCAGGCGACCGGGGAAGGGGAGAGATTAATGCGCGCGGCCTTG"
+        },
+        {
+            "contig_id": 208,
+            "length": 98,
+            "sequence": "TCATTCAGGCGTTGCTGAAAACGCAGATGTTGTGCCGGGGTGTAAGAACCCTGGCAATCACGAATCATCCCGGGGTCAAGCATCAAACCGGATTCATC"
+        },
+        {
+            "contig_id": 209,
+            "length": 48,
+            "sequence": "TTCCAGTGCTGTTATTCTGTCGTCTGACTCTCTGGCTACCTGAACAAG"
+        },
+        {
+            "contig_id": 210,
+            "length": 48,
+            "sequence": "CTTGTTCAGGTAGCCAGAGAGTCAGACGACAGAATAACAGCACTGGAA"
+        },
+        {
+            "contig_id": 211,
+            "length": 99,
+            "sequence": "ACTTGCGTTTAATGCGGCGTACCCAGTAGACGACATCAATAAAAAAATCGTCCAGCCCGCTGATGAACATGATGACCGCTAACGTTATCGCGATTACTT"
+        },
+        {
+            "contig_id": 212,
+            "length": 99,
+            "sequence": "ATCCTGGTCCATACGTCCATCTGGCTTATCTTTAATCAATTCACCCGATCTTTGATCTCATCAACGGTATCAAAATAAACCAGCGTATAACGTTCAAAT"
+        },
+        {
+            "contig_id": 213,
+            "length": 99,
+            "sequence": "GTGTGAGATCCCCCCTTTCGAACCAGAACAGGGTTTGCGCCCGGCATCGGCATAAAAGGAAACAAGCGCTCCCATAACCAAGATAAGTGCCAATTTTTT"
+        },
+        {
+            "contig_id": 214,
+            "length": 116,
+            "sequence": "CATGTCACCTTTGCCGATACTGCTGCGGGTGGTTTAGCCCCCGTAGAACTGACTGCCCAGACCACTGCGATTGAAAGCATTGCGCCATTTCTTGATACCGTTGCTCAGACCAGCGC"
+        },
+        {
+            "contig_id": 215,
+            "length": 98,
+            "sequence": "TTCCATGACGGGGCGTTGCCTGATGATACTGACCACCAGTGGTTTGATTAACATATTGGTCGCGGCCCGTTGTTGTATACCGGCGGCGAAAATGATCT"
+        },
+        {
+            "contig_id": 216,
+            "length": 98,
+            "sequence": "TTTCCTTTCAGCGAGGTACGTTCATTCCCCGGATTGTTAATCCATTCACCATCGGCAGTGAGCCGCGAAAAACCAGTATCAATCAGTCCATTAGTAAG"
+        },
+        {
+            "contig_id": 217,
+            "length": 98,
+            "sequence": "GTTTTCGCTCTCGTTGCGGATAATCTCCATCACCGCAGCGGAAGAAATACCGGACTCAATCCGCTGGTCTTCCGGGATGTCCTCCAGGCGTGCCAGGA"
+        },
+        {
+            "contig_id": 218,
+            "length": 99,
+            "sequence": "CAGGCGAACCTGGAAGAAATCAGGATACAGGAAGAAACATTGCAGAAACTGAACGCGAAGACATGGGGCGTGGAGTTTGTGCAGGACGGGAGAAGGAAA"
+        },
+        {
+            "contig_id": 219,
+            "length": 99,
+            "sequence": "TCACTGTTTAATAAACTGCCTCTGTTTTTATGAATAATTTTTTCCAGCGTATTGACTGATGAACATCGCCGTAACTGATACAGCCATTCCTGTTTTGTT"
+        },
+        {
+            "contig_id": 220,
+            "length": 97,
+            "sequence": "CTCATAGCTCACGCTGTTGGTATCTCAGTTCGGTGTAGGTCGTTCGCTCCAAGCTGGGCTGTGTGCACGAACCCCCCGTTCAGCCCGACCGCTGCGC"
+        },
+        {
+            "contig_id": 221,
+            "length": 97,
+            "sequence": "CTTAAAACGCAGTCTTAGAGAACCCTGTCATCTCTTGTAGGCCCATTTCGCGGCCCAGCGCGGTCATTGGGTGCACAACGACCAGTCCGCGAACGCT"
+        },
+        {
+            "contig_id": 222,
+            "length": 96,
+            "sequence": "CCGTTCCAGCGCGCGATTACTAAAAAAGAGCAAGCTGATATGGGCAAACTGAAGAAGAGCGTTCGCGGACTGGTCGTTGTGCACCCAATGACCGCG"
+        },
+        {
+            "contig_id": 223,
+            "length": 98,
+            "sequence": "TCTTTATAGACATGCCAGAAGTAATACAAGTGGTTGTAATTGATATGAGACATGCTCATTTCTCTCCCTGATAACAATGAAAAGGGAGCCGTTTATGG"
+        },
+        {
+            "contig_id": 224,
+            "length": 99,
+            "sequence": "GTTTCTTATGGCGTGGAGGAAGATGTCTTTCATCCGGTACGCGCGAAACAGGGGATGGTGGCGTCTGTAGATGCTACTGCCACTCAGGTGGGGGTGGAT"
+        },
+        {
+            "contig_id": 225,
+            "length": 99,
+            "sequence": "AGGCTATGGCAATGGATTTTAGCTGGCAGGTCGCGGCGAAGTCGTACCGTGAGCTTTACTATCGCTTGAAATAGTTTTCAGGAAACGCCTATATGAATG"
+        },
+        {
+            "contig_id": 226,
+            "length": 99,
+            "sequence": "GCATTATATCTCCGTGCTAGAAAAAACAAGTTTAATTCTGTTTTTTCACGGAAGGTCACTATGGCTTCAACAAATGCGCATCAAATAAAAAATAATGAT"
+        },
+        {
+            "contig_id": 227,
+            "length": 99,
+            "sequence": "GTAAGGCACAGTATTATTTTCTATTAGAGGGGACGGAGATGAAACTGTCGTCTGAGGCTTAGCGTGTACCACATTTTGTGCCGTCGCCATGACGGGGAA"
+        },
+        {
+            "contig_id": 228,
+            "length": 99,
+            "sequence": "GTAATCGACGATATCAACGATTTCACGATCAAATTCCGGGCGGATGTTGTTGATTTGAGCTGACATTGGGTACGTTTCCTTATTGTTATTCGTAGAGGT"
+        },
+        {
+            "contig_id": 229,
+            "length": 99,
+            "sequence": "ATTAAATAGGTTAGATCGACTAACTGCAGCTAATTATGGAATGCCTATAAATAGTAATCTATGTATTAACAAATTTGTAAATCATAAAGACAAAAGCAT"
+        },
+        {
+            "contig_id": 230,
+            "length": 154,
+            "sequence": "CCATTCCGACACACCAGGGCCGTGGCGCAGAGCAAATTTATATTCCGGTACTGATTAAAAAACGCGAGCAGGAAAAAGGCCTGGATCGCAGCAAAATGGTGGCATTCTCTAACTATTTCTTTGATACCACGCAGGGCCATAGCCAGATCAACGG"
+        },
+        {
+            "contig_id": 231,
+            "length": 98,
+            "sequence": "GTCGATATCCGGACCTTGCAGACCGAAAACTTCGCAGCCCAACTGATGGAACTGACGATAACGCCCTTTCTGCGGACGCTCGTGACGGAACATCGGCC"
+        },
+        {
+            "contig_id": 232,
+            "length": 99,
+            "sequence": "GATCGCAATGGCGACAGCCTGACTCTGCGCCCTGAAGGGACGGCGGGCTGTGTACGCGCCGGCATCGAGCATGGTCTTCTGTACAATCAGGAACAGCGT"
+        },
+        {
+            "contig_id": 233,
+            "length": 99,
+            "sequence": "GAAGTAAGGACAGAAGATGCTGAAGTTACTGAAAACTATTATGCGCGCCGGAACCGCGACGGTGAAATATCCCTTCGCGCCACTGGAGGTCAGCCGAGG"
+        },
+        {
+            "contig_id": 234,
+            "length": 99,
+            "sequence": "ATCAAAGACACCGTCGAAATTCTGCATATGGGGCAGATGCAGAGCCTGACAGTTATCACATTCAAAAAAACTCATCCCCAGGTCATCGAGCCATTGACG"
+        },
+        {
+            "contig_id": 235,
+            "length": 99,
+            "sequence": "CAGCGGCACAATGTCGATATTTTCCAGCCAGATGTATTGCCAGATATCCTGCTCGGTCCAGTTAGAGAGCGGGAAGACGCGGATGCTTTCGCCTTTGTT"
+        },
+        {
+            "contig_id": 236,
+            "length": 99,
+            "sequence": "CTCTTCAGGATCCGATTATGAGTCAAACATCAACCTTGAAAGGCCAGTGCATTGCTGAATTCCTCGGTACCGGGTTGTTGATTTTATTCGGGGTGGGTT"
+        },
+        {
+            "contig_id": 237,
+            "length": 99,
+            "sequence": "CGACCAGATAGCGGGCGGTAATATGCTGCTCCCAACCGTCTGCACGAAAAATGACATGCCATTTATCATCCTCACGCCAGATTTTTCGACACAGGCTAT"
+        },
+        {
+            "contig_id": 238,
+            "length": 99,
+            "sequence": "ACTTTATTCATAAACATATCACCAGACCGGCTCTGGCTAACGATGCGATGCCTGAACAGGACCCGGTGTTTAAACTGGCGGGAGTTGCCCCGGATTATG"
+        },
+        {
+            "contig_id": 239,
+            "length": 99,
+            "sequence": "GGATGGCTTCGAAGGTAACGAAGGTATCATCGTTATCGCCGCGACTAACCGTCCGGACGTTCTTGACCCGGCGCTGCTGCGTCCTGGCCGTTTCGACCG"
+        },
+        {
+            "contig_id": 240,
+            "length": 99,
+            "sequence": "GTTTCATCAGACATATGTTTCGCTTTCGCTACGCTACGGCCGAGGAACACTTCACCTTCTTCTTCCGCGTACAGCAGTGGACCCAATTTCTCAGAGAAG"
+        },
+        {
+            "contig_id": 241,
+            "length": 98,
+            "sequence": "ATGATTGACCGTCTGGCACTGACGCCCGCACGGCTGAAAGGCATTGCCGATGATGTGCGCCAGGTGTGCAACCTCGCCGATCCGGTGGGGCAGGTAAT"
+        },
+        {
+            "contig_id": 242,
+            "length": 98,
+            "sequence": "GCTCGGCGCTAAGCTCTGCAAGCACGGTTTTCAGCGCCGCTTCCATTGACTCAATGTAGTCACGCGGATGATGACGGAACTGGTTATTTGGGGCATCA"
+        },
+        {
+            "contig_id": 243,
+            "length": 98,
+            "sequence": "GGTAAAACGCTGCGCATCCATTTTAATGACTGCGGACAAGGCGACGAAACCGTTGTCCTGCTGCACGGTTCCGGCCCGGGTGCTACTGGCTGGGCGAA"
+        },
+        {
+            "contig_id": 244,
+            "length": 75,
+            "sequence": "CTGTACAACGCGTTTGGTCAGCGGCTGATTTCCACCATTTATACTCAGGCCAACCAGTATCGCGTGGTGCTGGAG"
+        },
+        {
+            "contig_id": 245,
+            "length": 99,
+            "sequence": "TCTATATGCGTGACCAATACAACCTGACACTCTCTCGCCAGCAAACGCAACTGTTCAACGCATGGGACAAGATGTATCCGGTTACCGACTGGGAGTGCG"
+        },
+        {
+            "contig_id": 246,
+            "length": 99,
+            "sequence": "AAATAATAGCAACGCCTGCCCCGGCCCCATACGCAGTACGCGCCCGATATGGTTGGCGGCATCTTCGCAAAGCGCGATGTGAGAATGGCTGGTCAGAGG"
+        },
+        {
+            "contig_id": 247,
+            "length": 99,
+            "sequence": "GTTTAATTGCTGGTATTGCGGTGGCAATAAAATCTATTAACCCGACCATTCGTGTTATTGGCGTACAGTCAGAAAACGTTCACGGCATGGCGGCTTCTT"
+        },
+        {
+            "contig_id": 248,
+            "length": 98,
+            "sequence": "CTCCATATCCTTACCGGTCGATACCCCGTCACGTACCGGGTCAGCACCGTAGGAATACTGCTCGCTGGCTTTCAGGTGCTCTTTCTCACCAATCTCAC"
+        },
+        {
+            "contig_id": 249,
+            "length": 98,
+            "sequence": "AGCCTGTGTTCTCCATGTGGCTGTCCATTGCCATTCGTGGTCTGCTGGCAATGGGAGAAAACCGTAACCGTCGTGTGTGGTTTTTCTGTGATGTGTTA"
+        },
+        {
+            "contig_id": 250,
+            "length": 99,
+            "sequence": "ATGTCTATCTTTATTGCCAGCCTGGCCTTTGGTAGCGTAGATCCAGAACTGATTAACTGGGCGAAACTCGGTATCCTGGTCGGTTCTATCTCTTCGGCG"
+        },
+        {
+            "contig_id": 251,
+            "length": 99,
+            "sequence": "GAGAATCCCCCACAGGCCAGTGTGATGAAGCAAGGCAGTACGGTAAGAGGGTTTATCACGGGGATCGCCTGTTCAGTGGCTGTCGCCTCAGCATTGTGG"
+        },
+        {
+            "contig_id": 252,
+            "length": 99,
+            "sequence": "GTATTGGTGTCAGTCGCGCGGTATTGTATAAATGGAAAGATGAAATTATCGGCAACAGTGCTTACCAGACTATGCGTAAACATAACGAACCTTCCCTGG"
+        },
+        {
+            "contig_id": 253,
+            "length": 97,
+            "sequence": "CCTCTATCCGGTAACTCACAATCGCAGTCTGATATTTTTGCTTGGTCTGGAGCGTTTTTCTTTACTGTCAAAATCGCTGGCGATGGATAGCGAGAAC"
+        },
+        {
+            "contig_id": 254,
+            "length": 99,
+            "sequence": "GTACTACCAGCTGTCACTGCAGAAGGCTAAGGACAAGTATGGTGATGTGAAACAGCTCATAGCCTCCATCTTCCATGAACACCGGGGATGTTATGGGTA"
+        },
+        {
+            "contig_id": 255,
+            "length": 99,
+            "sequence": "GTAGGAGATACCGTAATCTTTGCCATAAATGTGAAATTGATGGAGATGGTCGTCCCCCCAGCCCTGCACTATCTGGAAAATGAAGTGAAGCGCGGCCAG"
+        },
+        {
+            "contig_id": 256,
+            "length": 98,
+            "sequence": "GGTCGATACAGCCCAGGAACCCAGACTTTCTCGACTCTTTTCTAACCGGGTCATTGCACGTTATCCGGCGTTTGAAGAGTTTTACGGCATGGAAGACG"
+        },
+        {
+            "contig_id": 257,
+            "length": 98,
+            "sequence": "GGGCCATATTGGCAAAGGAGCTGGATTGCGGTGCCTGCAAAGTGCCCTGAATAATGCCGTTGTCCTGTACCGGGAAGAAACCTTTCGGAATGAATACC"
+        },
+        {
+            "contig_id": 258,
+            "length": 99,
+            "sequence": "GTCGTGGACTGGCGAAAGTGCTGAATCATCCGTGGCTGACCTTAAGCGTGGCACTCAGCACGCTGCTGCTTAGTGTTCTCTTGTGGGTATTCATTCCGA"
+        },
+        {
+            "contig_id": 259,
+            "length": 99,
+            "sequence": "ATGAAGCGTGCTGTACAGAACGCAATGCGTCTGGGCGCTAAAGGTATCAAAGTTGAAGTTAGCGGCCGTCTGGGCGGCGCGGAAATCGCACGTACCGAA"
+        },
+        {
+            "contig_id": 260,
+            "length": 99,
+            "sequence": "ACCACGGCCAACAGCTTTCAGACCGAAGCTGCCGAAGCTAACATCCGTACCCTGCGCCAGACCGCGGTTACGGCCTTTGTGCATTTTACGGAATTTTGT"
+        },
+        {
+            "contig_id": 261,
+            "length": 99,
+            "sequence": "ATTTTTGCATATTACTTCATTGGCTGCGATGATTTTTCGTTAATATCCATTATGTTAAGAAGTTCGGGATGAGTGTGAACTCATTGGATTTTTTATCCG"
+        },
+        {
+            "contig_id": 262,
+            "length": 97,
+            "sequence": "GATTAAAGAATAGCGTAATGACGTCGCTATGTTCACCGATTGCCGGATGCGGCGTACCGTAGGTCAAAGAAGACGCGTCAGCGTCGCATCCGACACA"
+        },
+        {
+            "contig_id": 263,
+            "length": 99,
+            "sequence": "GGGTCAATTAGCTTCGTATTGATGGTTTGCTCATTTGTTGGGCCTTCACTTCCCCCGTAAGGCCTTTCTTTTTCTTTCGTTGTGCTCTGTGCAGGGTGT"
+        },
+        {
+            "contig_id": 264,
+            "length": 99,
+            "sequence": "GTACGGTGTCGTTACATCTAACAGATGTTCCCTGGAAGCAAGCACTACAAACTGTAGTGAAAAGCGCCGGACTGATAACGCGTCAGGAGGGCAACATTA"
+        },
+        {
+            "contig_id": 265,
+            "length": 99,
+            "sequence": "CAACAATACTGAACGAACGCCGCTCAACGATAACCACATCAACATGCCACTGAGACACCATCCTGAATAACTGCCACCACTGGCGTGATCGTGGCCGGA"
+        },
+        {
+            "contig_id": 266,
+            "length": 99,
+            "sequence": "GTTCAGAATTGTGGATATGAAGCGGTGGTATCTGTGTCCGCAGGTACGGGTCGCAGATATCGTCCAGCTGAACGGGAATATCCGGCCACGATCACGCCA"
+        },
+        {
+            "contig_id": 267,
+            "length": 99,
+            "sequence": "GAGTATATTGATGAAACCGACGTTAGATTTGATCCGGATAAAATGACTATATATTGGAATGGTAAGGCGGCTTTATTTTGTTCAACTGATTTAAAATCG"
+        },
+        {
+            "contig_id": 268,
+            "length": 98,
+            "sequence": "TCCACCACCAGTGGCTGCGTCGGGGGGCCGTAACATCAGTCGTTTTTTGCGTTGTGGTCATGCAACACTCCTGTATTTCTCAAGTTCTTCCACCCAGG"
+        },
+        {
+            "contig_id": 269,
+            "length": 98,
+            "sequence": "GTGGTGATCCACAACAACACGCTCTACTACACTGGTGTACCGGAAAACCTCGACGCCGATGCTTTTGAGCAAACCGCCAACACGCTGGCGCAGATTGA"
+        },
+        {
+            "contig_id": 270,
+            "length": 96,
+            "sequence": "ATGTTTTGATGCTGATGAGCTGAAGCGTATTAAGAAAGAGCTGGAACCTAAAATGGGCATGGATCTCAATCTGGTACAGCTGATTGCCTATACCGA"
+        },
+        {
+            "contig_id": 271,
+            "length": 99,
+            "sequence": "GTATAAGGATGCACTGCCAGCTTGTTCTGCTGAGCATCTTGCACCATGCCAGTGAGTTTGATATTACCCGGCTGCGATGTCTCCTCAATCAACATATGG"
+        },
+        {
+            "contig_id": 272,
+            "length": 99,
+            "sequence": "GTTCAACAGATATTCGGTATCCCCTGAAAACTCGCGGATAGCGCCAGTCTTCACATACATATTCAGCTGGCTGTTGTCTGCGGTGATGTCATATCCCAG"
+        },
+        {
+            "contig_id": 273,
+            "length": 99,
+            "sequence": "ATCGCGATGATTGTGTTTATTATCGCTGGCGGCGGCGCGTTTAAGCAGGTATTAGTAGATAGCGGTGTCGGGCAGTATATTTCACACTTAATGACCGGA"
+        },
+        {
+            "contig_id": 274,
+            "length": 98,
+            "sequence": "ACGTTGATAATCGGCAACACCACACCCGCGGTGGTAATGGCCGCGACGGTGGCAGAGCCCAGAGCGATACGCAACAGCGCCGCAACAGTCCAGCACAT"
+        },
+        {
+            "contig_id": 275,
+            "length": 97,
+            "sequence": "GTGATTATTTCCGCTGTCGTGGCGTTGCTGGTTAGCAATCTTATTTATCATAGCGACGCGTTACTCTACAGCGTACAACTCTCAGTGACGGTTCAGG"
+        },
+        {
+            "contig_id": 276,
+            "length": 99,
+            "sequence": "GGCTACGACCATACAACATGCCAATGGCAAGACCGATAAATTGCGTCGGTGTAAAGACACCACCGGGCGCGCCAGAACCACTACTCGCCAGCACGGCAA"
+        },
+        {
+            "contig_id": 277,
+            "length": 99,
+            "sequence": "TGTCTATACGCGGCGTGAATCCTACGTAATGCCGATGAACATTACCGAGTTTTGCAGCAAGCTGCCGCCATCGCATTTTTTCCGCTGCCATCGCTCATT"
+        },
+        {
+            "contig_id": 278,
+            "length": 98,
+            "sequence": "GTATGCAACTGGCGCTATTGAAATCCACTTTACCGAAAGATGGCCCGCAGATGACCACCGCCGAAAAGGTGCGGATTTTCCTTTTCGGCGTGTTTGAA"
+        },
+        {
+            "contig_id": 279,
+            "length": 98,
+            "sequence": "GCAAGCTTCAAACCGCAAAGCGGAGGAATGGAGCAGACGTTTCGCCTCGACGCCCAGCAGTACCACGCCCTGACAGTGGGCGATAAAGGTACGCTGAG"
+        },
+        {
+            "contig_id": 280,
+            "length": 98,
+            "sequence": "GGATTGGATTGGGTTCGACAAATAGTTTGTTGTGTAATGGCATCAGACGCTGATTAATAACGCGTGCCTCGGCAAAATGCCCTTCTGCTGCCAGTTTG"
+        },
+        {
+            "contig_id": 281,
+            "length": 99,
+            "sequence": "CCCTTGAAACGTCCGGGGTAGTCATACACTTCATACTGTGTGCGCTGGTAATCCTGGTGCTGGCCTTCCTGATCAAAACGCCCTGCCCAGCCGGGTCGT"
+        },
+        {
+            "contig_id": 282,
+            "length": 99,
+            "sequence": "CATGCGCTCTCAGGCCAGCCAGGGAAAAGGTGTTAAAAATCCCGGTACTCGACCGGGATTACGTGGGCGTTTTTTTCTAATCAGACAGGAATCTGCTGA"
+        },
+        {
+            "contig_id": 283,
+            "length": 99,
+            "sequence": "GATTTAAGCGATAACGCCCCGAAAACAATGTAATACTCTTCCTGTTGTACGCTGGAGATCCCTACCGATGACAACGGCATCATCTTCTGATTTCTTAAT"
+        },
+        {
+            "contig_id": 284,
+            "length": 99,
+            "sequence": "AATCAATATTCTATTTACTTCCCGCCAAATGATTATCGAAACCTTTATTTGTCCGGTAAGTAGTATCAGCAATCCAGATGAATTTAATACCTTCTTATT"
+        },
+        {
+            "contig_id": 285,
+            "length": 109,
+            "sequence": "CGGTAAACGGCGCGTGAGCGCCGATATGTGCTTCCACCAGATACGGCTCGGTTGCTGCTTTCTTCGCCTCATCAATCTGACGGGCGAAGCGGATGTTTTCTTCTACACC"
+        },
+        {
+            "contig_id": 286,
+            "length": 98,
+            "sequence": "CGTATTGGTCGCTTTGTCATGCGGCGCAAACACCGGCTCATGAAAACCGGCAATAATCAGATCCAGCGAATCAAACATTTTGCCACTGCAGTCAATTT"
+        },
+        {
+            "contig_id": 287,
+            "length": 99,
+            "sequence": "GGAGAGAGTTATGTATCCCGTCGACCTTCATATGCATACCGTTGCTAGCACGCATGCATATAGCACATTGAGTGATTACATTGCCCAGGCCAAACAAAA"
+        },
+        {
+            "contig_id": 288,
+            "length": 99,
+            "sequence": "TATTCAACGTGAGAAGTGTTGATGGTGATACCACGAGCTTTTTCTTCCGGCGCGTTATCGATCTGGTCGAATGCACGAGCAGCACCGCCGTAGGTTTTA"
+        },
+        {
+            "contig_id": 289,
+            "length": 99,
+            "sequence": "GTACAAAACCGCACGTTAACGTTGGTACTATCGGCCACGTAGACCACGGTAAAACTACTCTGACCGCTGCAATCACCACCGTACTGGCTAAAACCTACG"
+        },
+        {
+            "contig_id": 290,
+            "length": 98,
+            "sequence": "GGATTTCCTGGTGGTAAATGCAGGTATTGGCGTCTTTGGCGATGCCCTGGAATTAAATGCCGACGATATTGATCGCCTTTTCAACATCAATATTCATG"
+        },
+        {
+            "contig_id": 291,
+            "length": 99,
+            "sequence": "TGTTACGACCGCATACTTTCGGTTGGGTAATGCTCCCATTGATTCAAAAGTCTTGCGTCCAACCAACAGCCATTGGTTATAGGTAATAGCTTTAAACAG"
+        },
+        {
+            "contig_id": 292,
+            "length": 99,
+            "sequence": "TGAGAAAGGAGAGGGACAATGAAACAGATTTCTTTATTTATTCCTCTGCTGGGGACCTTATTACTTTCCGGCTGTGCCGGAACCAGTACGGAATTTGAG"
+        },
+        {
+            "contig_id": 293,
+            "length": 93,
+            "sequence": "GGGGGATTTCTGTTCATGGGGTAATGATACCGATGAAACGCGAGAGGATGCTCACGATACGGGTTACTGATGATGAACATGCACGGTTACTGG"
+        },
+        {
+            "contig_id": 294,
+            "length": 97,
+            "sequence": "GCATTTGATCCACTTCGCTGTCGCAGTTGCCGCGCACAGCGATAACCTTATGTGCCACTTCATTAAGCCGTTCAGCGACTTTGGCTGGCGCGTAACC"
+        },
+        {
+            "contig_id": 295,
+            "length": 97,
+            "sequence": "GGATTATGGCCGGTGGTCGACAGACATGATGAAATCACTGGTTGCAGGAAAAACGGTTACCGTCACATATTTTCAGCGAGATCGTTATGGTCGTATT"
+        },
+        {
+            "contig_id": 296,
+            "length": 101,
+            "sequence": "CGTCAAACTGGTGCTGGAAAACGAAGTGGTACACGGTTCACTGGAGGTGCAGGATGGCGAAATTCGCGCCTTTGCCGAAAGCCAGAGCCGCCTGCCGGAGG"
+        },
+        {
+            "contig_id": 297,
+            "length": 99,
+            "sequence": "GTATGCGGCAGGGGCCAGTATGATCCTGGGCGGTGTGGCGCAGATGCTGGCACCGAAAGCCAGGACGCCCACGGCAGCCAGTACAGATAACGGCAAACA"
+        },
+        {
+            "contig_id": 298,
+            "length": 99,
+            "sequence": "GTTTATCCGTTCCAGCGAACTGCGTTTCGCCCGCTGGAGCGAGATCGATTTCAGGCACAAAATCTGGACCATCCCCGCCACCCGCGAGGCAAACGACAA"
+        },
+        {
+            "contig_id": 299,
+            "length": 99,
+            "sequence": "CCCTGAGTCCATGCCCGCAGATTTCAGTTTTCGTATCATTCCCCATCAGGCGTAGCGCCCGGTTGGTGGTGTTTTCACTCATTGGCTTGTACGGGTTAT"
+        },
+        {
+            "contig_id": 300,
+            "length": 99,
+            "sequence": "CCGTTGAACCGCGCCGTGCGTTTATTGAAGAGAACGCCCTGAAAGCGGCGAATATCGATATTTAATGACGTTAACAATGCGAGCGTGCCTGATGCGCTA"
+        },
+        {
+            "contig_id": 301,
+            "length": 98,
+            "sequence": "GTACAGCTCTGACGGCCCGGATTTTGAGTTTGTGCAGCAGAAACGTAAAGAGGGGCTGAGTATTCATGAGGCGGTGTGGCAGCTGGCGTGGAAGAAGT"
+        },
+        {
+            "contig_id": 302,
+            "length": 148,
+            "sequence": "GTGTATATTAATTATGTGGTTAATGCCACGTTAAAACAGATATTAAAAATCGCCGATGCAGGGAGAGCGACCTCCCCGCATCGACTGTCCATAGAATCCTTTGAGAGGAGGTTCCTATGTATCCGACGGATCGTAGACAACTTAATAC"
+        },
+        {
+            "contig_id": 303,
+            "length": 99,
+            "sequence": "ATTCGTTGATGACCATTGCGCCAGCGTCATGGCGTTAAGCGGAGCGGGTTCATCCAGGCGGATAAACTCGAGCAAATGTTCACGATGTTCGGCGATCGT"
+        },
+        {
+            "contig_id": 304,
+            "length": 98,
+            "sequence": "GATTATGGCCTATCGTTCCGCACCGCTCTATGAAGATGTTATCTGGCGAACGCATCTCCAGCCGCAGGATGCTGGGCTTGCACAAGCCATACGGACGA"
+        },
+        {
+            "contig_id": 305,
+            "length": 99,
+            "sequence": "GTATGCGTTTTAACGCGTTCCTGTGTTTTCAGCAAGGTCTGACTGAAGCGCGTTCCCGGTGCCCCCGAACCAACCATTATCCCAAAAAATGCACCGGAA"
+        },
+        {
+            "contig_id": 306,
+            "length": 98,
+            "sequence": "GTTCAGTAGATGTCTCTTACGAAGGCATTTTGCCGGATCTGTTCCGTGAAGGGCAGGGCGTTGTGGTGCAGGGCGAACTGGAAAAAGGCAATCATATC"
+        },
+        {
+            "contig_id": 307,
+            "length": 111,
+            "sequence": "TCGGTGCGCAGTTCGTCTGGCGAGAAGGCATCAGCCCCCACGAAGCGGAATTTACTGTTCCCCGCCACCGCCACTTCACTTTCGGTCACCAGACGACGAATGGTCTGTACT"
+        },
+        {
+            "contig_id": 308,
+            "length": 99,
+            "sequence": "AAAACCGACCATATAAATGATGTAGAGCGTCAGGACGATAGCGGTAGCGCGAACGAGGATGAAATCATGTACGCCATTGCGTCCTAATGCGGAGGCGTT"
+        },
+        {
+            "contig_id": 309,
+            "length": 99,
+            "sequence": "ATGATGGATTTTGGCTATCTGGAAGAAACATTCGAAGCGGGTAAACGCTCCGCCAAAATCTCCTTTGTTATTACTGTCGTGCTTTCACTTCTCGCAGGA"
+        },
+        {
+            "contig_id": 310,
+            "length": 48,
+            "sequence": "GGTAAATTCCAGCGGTTCGGTAATTCCCACCAGCATGGCGGTTAAGGT"
+        },
+        {
+            "contig_id": 311,
+            "length": 48,
+            "sequence": "ACCTTAACCGCCATGCTGGTGGGAATTACCGAACCGCTGGAATTTACC"
+        },
+        {
+            "contig_id": 312,
+            "length": 76,
+            "sequence": "ATATCAAACAGCACGGAATAGGCTTCCGGGGTGTTGAAATCGTCGTCCATCGCTTCAATAAAGCGCGCTTCAAACG"
+        },
+        {
+            "contig_id": 313,
+            "length": 131,
+            "sequence": "TTAATATTGTGCGGAATACCTACTACGGCGGCTTCGGCAATCTTCGGATGTGCCACCAGCGCCGACTCAATCTCTGCCGTTCCCAGACGGTGACCGGAGACGTTCAGCACGTCGTCCACGCGCCCGGTGAT"
+        },
+        {
+            "contig_id": 314,
+            "length": 98,
+            "sequence": "GGCTAATAACACCACTTGCAAGAAGGCAAAAATAAACGCACCGATAATCATAATATGCGTCAGGGGGATTTTCCTTTGCTCCTTCATTTTAAATAACC"
+        },
+        {
+            "contig_id": 315,
+            "length": 99,
+            "sequence": "GGCGAAAGCTGGCGGCGCGGGCGCACTACTGGTCAGCCGTCCGCTGGATATCGATCTGCCGCAGTTAATCGTCAAGGATACGCGTCTGGCGTTTGGTGA"
+        },
+        {
+            "contig_id": 316,
+            "length": 98,
+            "sequence": "GCCGTCATCTCTTTAACAGAGGTTTTGCCGGAGGAGCCCGTCAGAGCAACCACGCGCGCCGGAACTTGCTGGCGAACCCATGCAGCCAGTTCACCAAA"
+        },
+        {
+            "contig_id": 317,
+            "length": 99,
+            "sequence": "TCGTTGTATTGCTCAGTTACTGCGTAACGAAAGCCCCAGGGCGATTGACTTCACCATCACCCACGGTAAGGGGCGTAAGGGAATCATTATCCGCACCAA"
+        },
+        {
+            "contig_id": 318,
+            "length": 151,
+            "sequence": "GTAATAATGAGACCCATTTCCGTTGCACTAAGGGAGCAGGAAAAGGTTTATGCGCACATACAGAGTTTAGAGTGAATGGAGGCTTACAGAGTAACCCCGCAGCATACTGGAATGGATGGATGAGGATGGAGCCTAAAGAGGTCAATATAGG"
+        },
+        {
+            "contig_id": 319,
+            "length": 99,
+            "sequence": "GAACGATGCGTGGGGAAAGGCGGTCAGCACCACGCAGGGCGGGCTGACGCGCTGTATGGAGTATGACGCGCCAGGACGTGTCATCAGCCTGACCAACGA"
+        },
+        {
+            "contig_id": 320,
+            "length": 99,
+            "sequence": "TCTTCACTCTGCGTGAGTTTTCCGGTCAGGTCATAATGATAACGTTGCGTCCGCCCGTCAAAGCCGCCCTGCTGTACCAGGCGGTCCAGCGCATCGTAG"
+        },
+        {
+            "contig_id": 321,
+            "length": 97,
+            "sequence": "CGTCATCCTCCGTCATGTCCGCCACATCCGGGGAAGCGGGGATAACTTCATTCCCGTCCGGGCCAAAGCGGACGCCTCCGGCAAGCCCTGCCGCTTT"
+        },
+        {
+            "contig_id": 322,
+            "length": 37,
+            "sequence": "TTCCGCTGGCGTACGGCGATGAACGAATATTACATGG"
+        },
+        {
+            "contig_id": 323,
+            "length": 37,
+            "sequence": "CCATGTAATATTCGTTCATCGCCGTACGCCAGCGGAA"
+        },
+        {
+            "contig_id": 324,
+            "length": 98,
+            "sequence": "GTAACATCTATTCATTATCTCAATCAGGCCGGGTTTGCTTTTATACAGCCCGGCTTTTTTAATGAAGAAAATATGGAGAAAAACGACAGGGAAAAAGG"
+        },
+        {
+            "contig_id": 325,
+            "length": 98,
+            "sequence": "GAGCTGCGCTTAATCGCGATTCAGAAGAGTCGGTTTTAATAATTTCATCATATAAGGAAAAAAAAAAATCAACAGTAGCAAAACAAAGCTAAGGAAAG"
+        },
+        {
+            "contig_id": 326,
+            "length": 99,
+            "sequence": "CAGCAGTCTCTGGCTGGCAATTCCTGCGTGATTCACATGGCTGCATAGCTATGCATGTGGTTAAAATTTACCGGGTGCGATCGCGGCAGTTTTTCGGGT"
+        },
+        {
+            "contig_id": 327,
+            "length": 99,
+            "sequence": "TTATAAGATCTACCGCGAAGGCTTTACCGGACTGGATCTGGCTTCGTCTGCCGCGCAGTCGGTAGTGTTGATGTTCCTCGTCATCGTGCTGACGGTGGT"
+        },
+        {
+            "contig_id": 328,
+            "length": 99,
+            "sequence": "ATCGCATTCAATCACGTTGTTCCGGTACTTAATCTGTCGGTGTTCAACGTCAGACGGGCACCGGCCTTCGCGTTTGAGCAGAGCAAGCGCGCGACCATA"
+        },
+        {
+            "contig_id": 329,
+            "length": 99,
+            "sequence": "GGTATCGCGATAACCCTCTGGTGATCCGTGGGCCTGGCGCGGGGCGCGACGTCACCGCAGGGGCGATTCAGTCGGATATTAACCGCCTGGCGCAGTTGT"
+        },
+        {
+            "contig_id": 330,
+            "length": 75,
+            "sequence": "GACCTTAGCTTTGCTGCAACATCAGCCCGCAGGCACCAGACCAGGGGATTCATCCTGAAGAGACAGCGCAGGTGT"
+        },
+        {
+            "contig_id": 331,
+            "length": 75,
+            "sequence": "ACACCTGCGCTGTCTCTTCAGGATGAATCCCCTGGTCTGGTGCCTGCGGGCTGATGTTGCAGCAAAGCTAAGGTC"
+        },
+        {
+            "contig_id": 332,
+            "length": 99,
+            "sequence": "CAGTTTCTGCAATGTTTCTTCCTGCTTCCTGATTTCTTCCAGGTTCGTCTGTATCCGCCCGCCAAGATACCAGAGCGTCCCGCCACTCACGGTAAACAG"
+        },
+        {
+            "contig_id": 333,
+            "length": 99,
+            "sequence": "AAAGACGCTATAGCCCTGTTCACAGCTTCGACAGAGGAATCACTGAAAAAACACCGGGAAGGGGTGAAAGAGGCGATGATGCAGCACAGGAAGGACGTG"
+        },
+        {
+            "contig_id": 334,
+            "length": 98,
+            "sequence": "GTCTTAATCCACTTAACCTGCCATTTTTCATAGTTTCACCATCCCAGTGAAGGACCATCCAGTGTGCGTTCCTGTATTTCCGGCTGGCGTTCCCGCTC"
+        },
+        {
+            "contig_id": 335,
+            "length": 98,
+            "sequence": "ACGTCACACCGGGAAATATTTTCCGCCGGGCTTCCGGAATAGGATTACCGCATGCTTCACAGAGATAAACAGGAATACCATGAGCATTTATTTTCTGG"
+        },
+        {
+            "contig_id": 336,
+            "length": 79,
+            "sequence": "ATTTTTACCTGTCTGCTGCCGTGATCGCGCTGAACGCGTTTTAGCGGTGCGTACAATAAGGGATTATGGTAAATCAAAC"
+        },
+        {
+            "contig_id": 337,
+            "length": 99,
+            "sequence": "ATTTAAGCCAGGCGGTGCTGGATTTACAGTTCGGTCATTCCCAGCGGGTAGGGTATGATGTAGCGACCAGTATGATCAGTCAGTTGCAACGCATTGGCG"
+        },
+        {
+            "contig_id": 338,
+            "length": 96,
+            "sequence": "ACGTTCAGCACAGATAGCGGCTGCTTTAACGGTACGCGGTTCGTCACCTTCCGGCAGAACGATACGTTTGCCCGCTTTGCGCGCAAGTTCAGTCAG"
+        },
+        {
+            "contig_id": 339,
+            "length": 98,
+            "sequence": "CAACGAATGGAAGGCAAATCCGTATGCAAATCTCCTCGGGCAAAAAGCGCCCGGACTTCTGCTTCAAAACCTGAAGCCAACATCTGATGAAAACGCTG"
+        },
+        {
+            "contig_id": 340,
+            "length": 98,
+            "sequence": "AGCTTCCTGCGCTTCACGACGTGCCGCCAGTTCGGCATCGCTTACCTGTAACTGAATGCCACGGTTGGGAATGTCGATAGCGATAAGATCGCCGTCTT"
+        },
+        {
+            "contig_id": 341,
+            "length": 98,
+            "sequence": "GTATGTGCCCGTTTTGATGACGGTACAGCGGTTTTTCGCTCAAGCAACAGCGCATTCTGGCGCATGATCCGGTAAACACGTTTGGTATTGAACGCAGG"
+        },
+        {
+            "contig_id": 342,
+            "length": 98,
+            "sequence": "TCTCGGCACTCGATCCATTAATTCGCACCGAGATGCAGGATGAGCTGGTAAAATTACAGGCGAAACATCTGCGCACCATTGTCTTTATTTCCCACGAT"
+        },
+        {
+            "contig_id": 343,
+            "length": 99,
+            "sequence": "ATATTAAGCCATTACTAGCGATAACTCATTCCAGACAAAGGTGAGCTATTAATTATGTAATCGGCTTATAGCTCTTTACAAAAAGACCGCACGGGTGTT"
+        },
+        {
+            "contig_id": 344,
+            "length": 144,
+            "sequence": "GAGTTAAATAAGCCTCTGCTACGTAAGGGTTATAGCTTTTGCCTTAAAGGTGCATTTAAAATGCATCTTATCTTATTAAGAATGAGGTATCAGCTATGGCTTATCGCGACCAACCTTTAGGTGAACTGGCGCTCTCTATTCCTC"
+        },
+        {
+            "contig_id": 345,
+            "length": 99,
+            "sequence": "AGTTATACAGCGAGAACAGGAGATAAGGGACGAACGGCTGATACAGGAACGCGAACATGAGTTATCCCTGGAGCGGGAACGCCAGCCGGAAATACAGGA"
+        },
+        {
+            "contig_id": 346,
+            "length": 98,
+            "sequence": "ATATCTGTCAGCATCGTACGTATTGTGGCGTATTTATCACCGGCTTTCAGTGCAGCCCGGTGATAAAAATAACTGCTACGGGCAAGGCTCAGAACATG"
+        },
+        {
+            "contig_id": 347,
+            "length": 99,
+            "sequence": "GGTACATATAAAGCAGGTACGGCAGGAATGCGCTGCGGTTCCAGGTTGGCGTGACGACGCTGACGAAGGGTTTTTCGCGGTGGGTAGCTAGTGTTTTGA"
+        },
+        {
+            "contig_id": 348,
+            "length": 118,
+            "sequence": "CAATTATCTCTTTTAAACTTTTAGGGTTCATTTTTGACTCACTTCTTTAATTTTCGTACTATTTTGAGGAACTGATCAAAAATACCTCCCAGCACTGCCACCTCATTAAGCACAAAGT"
+        },
+        {
+            "contig_id": 349,
+            "length": 99,
+            "sequence": "CCCCTGTCGCCGGGGGCTGATACAGCCACAACCTGCCGCACTGACTGTCCAGGGTAAATGAACAGCCCACAAAATTTTTTACCTAAAACCCGGTAAAAA"
+        },
+        {
+            "contig_id": 350,
+            "length": 99,
+            "sequence": "CAGCAACTGCTGGCGCAGCGCGATAATCTCCCGGACCAGCGCCTGCTGCTGATGCCAGGCCGCTTCCAGTTCATCCAGCGCCGTCAGCGATTCATCGTA"
+        }
+    ],
+    "reconstructed_genome": null
+}

@@ -1,0 +1,48 @@
+{
+    "configuration": {
+        "DATASET": "SRR29154704",
+        "DATA_PATH": "data/raw/SRR29154704.fastq.gz",
+        "READS_LIMIT": "5000",
+        "KMER_LENGTH": "12",
+        "KMER_FREQUENCY_THRESHOLD": "0.7",
+        "MIN_KMER_FREQUENCY": "25",
+        "CANDIDATE_MIN_SHARED_KMERS": "7",
+        "CANDIDATE_THRESHOLD": "0.7",
+        "OUTPUT_DIR": "C:\\Users\\Admin\\GenomeReconstructionProject_DAA\\data\\results\\test_20261208_161647",
+        "reads_loaded": 2451824,
+        "reads_tested": 5000,
+        "initial_contig_count": 367,
+        "final_contig_count": 350,
+        "initial_reconstructed_bases": 35454,
+        "total_reconstructed_bases": 34344,
+        "contig_merges_performed": 17,
+        "valid_overlaps": 438,
+        "rejected_overlaps": 86,
+        "graph_nodes": 10000,
+        "graph_edges": 438
+    },
+    "dataset": "SRR29154704",
+    "reads_tested": 5000,
+    "contig_count": 350,
+    "total_reconstructed_bases": 34344,
+    "statistics": {
+        "mismatch_count": 9200,
+        "insertion_count": 3572,
+        "deletion_count": 3867,
+        "total_errors": 16639,
+        "total_error_bases": 25289,
+        "total_aligned_bases": 129704,
+        "error_rate": 19.497471165114412
+    },
+    "execution_times": {
+        "read_loading": 42.18083289999959,
+        "kmer_indexing": 0.9120617000007769,
+        "candidate_generation": 0.1633509999992384,
+        "overlap_detection": 6.23321229999965,
+        "graph_construction": 0.03344190000098024,
+        "genome_reconstruction": 0.0047428999987459974,
+        "contig_merging": 0.10279050000099232,
+        "error_detection": 0.9480466000004526,
+        "total_execution": 50.57893179999883
+    }
+}
